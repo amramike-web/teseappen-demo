@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#070B14">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Tese-dashboard">
+  <meta name="application-name" content="Tese-dashboard">
+  <meta name="description" content="Et trygt research-verktøy som er enkelt å bruke. A safe research tool that is easy to use.">
+  <title>Tese-appen DEMO — eksempeldata</title>
+    <style>:root{--ink:#e8ecff;--muted:#9aa3c7;--faint:#6b7399;--cyan:#00b3ff;--green:#00ffaa;--red:#ff6f91;--amber:#ffd84d;--high:#00ffaa;--dark:#05060d;--violet:#c84bff;--safe-t:env(safe-area-inset-top,0px);--safe-r:env(safe-area-inset-right,0px);--safe-b:env(safe-area-inset-bottom,0px);--safe-l:env(safe-area-inset-left,0px);}*{box-sizing:border-box}html,body{margin:0;padding:0}html{background:var(--dark)}body{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--dark);min-height:100vh;min-height:100dvh;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}.bg{min-height:100vh;min-height:100dvh;background:radial-gradient(600px 400px at 90% 0%,rgba(0,255,170,.16),transparent 60%),radial-gradient(500px 400px at 0% 100%,rgba(200,75,255,.16),transparent 60%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,#05060d;padding:calc(14px + var(--safe-t)) calc(14px + var(--safe-r)) calc(28px + var(--safe-b)) calc(14px + var(--safe-l));}.wrap{max-width:560px;margin:0 auto}.glass{background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.12);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.35),0 0 0 1px rgba(34,211,238,.06);padding:18px;}h1,h2,h3,p{margin:0}.eyebrow{font-size:11px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:600}h1{font-size:1.55rem;line-height:1.2;font-weight:650;letter-spacing:-.02em}h2{font-size:1.15rem;line-height:1.3;font-weight:650}.muted{color:var(--muted)}.faint{color:var(--faint)}.top{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:flex-end;justify-content:space-between;margin-bottom:14px}.top .meta{font-size:12px;color:var(--muted);text-align:right}#update-banner{display:none;margin-bottom:12px;padding:12px 14px;border-radius:14px;border:1px solid rgba(34,211,238,.45);background:rgba(34,211,238,.12);font-size:14px;line-height:20px}#update-banner.visible{display:block}#update-banner a{color:var(--cyan);font-weight:600;text-decoration:none}.steps{display:flex;gap:6px;margin:0 0 16px;padding:0;list-style:none}.step{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0}.step .dot{width:26px;height:26px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;border:1px solid rgba(255,255,255,.16);color:var(--faint);background:rgba(255,255,255,.04)}.step.cur .dot{color:var(--dark);background:var(--cyan);border-color:var(--cyan);box-shadow:0 0 16px rgba(34,211,238,.45)}.step.done .dot{color:var(--dark);background:var(--green);border-color:var(--green)}.step .lbl{font-size:10px;letter-spacing:.04em;text-transform:uppercase;color:var(--faint);font-weight:600}.step.cur .lbl{color:var(--cyan)}.btn{font:inherit;font-weight:650;font-size:15px;color:var(--dark);background:linear-gradient(135deg,var(--cyan),#0891B2);border:0;border-radius:12px;padding:13px 18px;cursor:pointer;box-shadow:0 0 18px rgba(34,211,238,.35);width:100%}.btn:hover,.btn:focus-visible{background:linear-gradient(135deg,#67E8F9,var(--cyan));box-shadow:0 0 28px rgba(34,211,238,.55);outline:none}.btn[disabled]{opacity:.55;cursor:default;box-shadow:none}.btn.ghost{color:var(--ink);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);box-shadow:none;width:auto;padding:8px 14px;font-size:13px}.btn.sm{padding:10px 14px;font-size:14px;width:auto}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}input,button{font:inherit}.input{width:100%;font-size:16px;color:var(--ink);background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px}.input.big{padding:16px 16px;font-size:17px;border-radius:14px}.input::placeholder{color:var(--faint)}.input:focus{outline:none;border-color:rgba(34,211,238,.7);box-shadow:0 0 0 3px rgba(34,211,238,.18),0 0 24px rgba(34,211,238,.2)}label.field{display:block;margin:0 0 12px}label.field span{display:block;font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--muted);margin-bottom:6px}.err{color:var(--red);font-size:13px;margin:0 0 8px}.lead{font-size:15px;line-height:22px;color:var(--muted);margin:8px 0 14px}.stack{display:flex;flex-direction:column;gap:12px}.note{font-size:13px;line-height:20px;color:var(--muted);background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.25);border-radius:12px;padding:12px 14px}.warn{font-size:13px;line-height:20px;color:var(--amber);background:rgba(255,200,87,.08);border:1px solid rgba(255,200,87,.28);border-radius:12px;padding:12px 14px}.tiers{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0 16px}.tese-tier{background:rgba(0,0,0,.28);border-radius:12px;padding:10px 12px;animation:tierPulse 6s ease-in-out infinite}.tese-tier .range{font-size:12px;font-weight:700;margin-bottom:2px}.tese-tier b{display:block;font-size:14px;line-height:18px}.tese-tier span{display:block;font-size:13px;line-height:18px;color:var(--muted);font-weight:400}@keyframes tierPulse{0%,22%,100%{transform:scale(1);filter:brightness(1)}8%,14%{transform:scale(1.06);filter:brightness(1.6)}}@keyframes teseFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.terms{display:flex;flex-direction:column;gap:8px;margin:0 0 16px}.term{display:flex;gap:8px;align-items:flex-start}.tag{flex-shrink:0;font-size:10px;font-weight:700;letter-spacing:.06em;border-radius:9999px;padding:3px 8px;margin-top:1px}.howto{margin:0 0 16px;padding:0;list-style:none;counter-reset:step}.howto li{counter-increment:step;display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:20px;margin:0 0 8px}.howto li::before{content:counter(step);flex-shrink:0;width:22px;height:22px;border-radius:9999px;background:rgba(34,211,238,.16);border:1px solid rgba(34,211,238,.45);color:var(--cyan);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}.plans{display:flex;flex-direction:column;gap:10px;margin:14px 0}.plan{background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px;cursor:pointer;transition:border-color .2s,box-shadow .2s}.plan.selected{border-color:var(--cyan);box-shadow:0 0 20px rgba(34,211,238,.28);background:rgba(34,211,238,.08)}.plan.hot{border-color:rgba(52,232,154,.35)}.plan.star{border-color:rgba(167,139,250,.4)}.plan .price{font-size:1.35rem;font-weight:700;margin:4px 0;letter-spacing:-.02em}.plan .price small{font-size:13px;font-weight:600;color:var(--muted);margin-left:4px}.plan p{font-size:14px;line-height:20px;color:var(--muted)}.badge{display:inline-block;font-weight:650;font-size:11px;letter-spacing:.06em;border-radius:9999px;padding:3px 8px;margin-bottom:6px}.pick{display:flex;gap:8px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}.radio{width:18px;height:18px;border-radius:999px;border:2px solid rgba(255,255,255,.3);display:inline-flex;align-items:center;justify-content:center;font-size:10px;color:var(--cyan)}.plan.selected .radio{border-color:var(--cyan);background:rgba(34,211,238,.2)}.seg{display:flex;gap:0;background:rgba(255,255,255,.06);border-radius:999px;padding:3px;margin:8px 0;width:max-content;max-width:100%}.seg button{font:inherit;font-size:12px;font-weight:650;border:0;background:transparent;color:var(--muted);padding:6px 10px;border-radius:999px;cursor:pointer}.seg button.on{background:rgba(167,139,250,.25);color:var(--ink)}.search-box .btn{width:100%;margin-top:10px}.quota{font-size:13px;color:var(--muted);margin:10px 0 0}.quota strong{color:var(--green)}.quota.low strong{color:var(--amber)}.quota.empty strong{color:var(--red)}.regime{margin:14px 0;padding:16px;border:1px solid rgba(255,107,133,.35);box-shadow:0 18px 40px rgba(0,0,0,.35),0 0 28px rgba(255,107,133,.18)}.badge-off{color:var(--red);background:rgba(255,107,133,.14);border:1px solid rgba(255,107,133,.55);box-shadow:0 0 22px rgba(255,107,133,.4);display:inline-block;font-weight:650;font-size:12px;letter-spacing:.14em;border-radius:9999px;padding:6px 12px}.facts{display:flex;flex-direction:column;gap:8px;margin:10px 0}.fact{display:flex;gap:10px;align-items:flex-start}.dot{width:8px;height:8px;border-radius:9999px;background:var(--red);box-shadow:0 0 10px rgba(255,107,133,.8);margin-top:7px;flex-shrink:0}.fact p{font-size:14px;line-height:20px;color:var(--muted)}.miss,.hint{margin:12px 0}.card{padding:18px;animation:teseFade .35s ease;margin-top:12px}.card-head{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:16px}.ring-wrap{width:5.5rem;height:5.5rem;flex-shrink:0;position:relative}.ring-wrap svg{width:100%;height:100%;display:block}.ring-score{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:650;font-size:18px}.tier-pill{display:inline-block;font-weight:650;font-size:12px;letter-spacing:.06em;border-radius:9999px;padding:4px 10px;margin-top:2px}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}.stat{background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:12px;min-width:0}.stat .val{font-size:14px;line-height:20px;font-weight:650;word-break:break-word}.summary{font-size:15px;line-height:22px;color:var(--muted);margin:0 0 14px}.blocks{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:10px}.block{border-radius:14px;padding:14px}.block.low{background:rgba(52,232,154,.06);border:1px solid rgba(52,232,154,.27)}.block.high{background:rgba(255,107,133,.06);border:1px solid rgba(255,107,133,.27)}.block h3{font-size:11px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;font-weight:650;margin:0 0 10px}.block.low h3{color:var(--green)}.block.high h3{color:var(--red)}.block-items{display:flex;flex-direction:column;gap:8px}.item{display:flex;gap:8px;align-items:flex-start}.item p{font-size:14px;line-height:20px;min-width:0}.lav-pill,.hoy-pill{flex-shrink:0;font-size:10px;font-weight:700;letter-spacing:.08em;border-radius:9999px;padding:3px 7px;margin-top:1px}.lav-pill{color:var(--green);background:rgba(52,232,154,.13);border:1px solid rgba(52,232,154,.47)}.hoy-pill{color:var(--red);background:rgba(255,107,133,.13);border:1px solid rgba(255,107,133,.47)}.item-dot{width:8px;height:8px;border-radius:9999px;margin-top:6px;flex-shrink:0}.item-dot.low{background:var(--green);box-shadow:0 0 8px var(--green)}.item-dot.high{background:var(--red);box-shadow:0 0 8px var(--red)}.nfa{font-size:13px;line-height:20px;color:var(--faint);margin-top:14px}.alts{margin-top:12px}.alts button{margin:0 6px 6px 0}.soft{border:1px solid rgba(255,200,87,.4);box-shadow:0 0 22px rgba(255,200,87,.12)}footer.foot{margin-top:20px;padding:4px 2px 8px;font-size:12px;line-height:18px;color:var(--faint)}.nav-mini{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.splash{min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px}.spin{width:28px;height:28px;border:3px solid rgba(34,211,238,.2);border-top-color:var(--cyan);border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.hidden{display:none!important}.again{font-size:13px;color:var(--cyan);margin:8px 0 0}@media (min-width:520px){.tiers{grid-template-columns:1fr 1fr}.blocks{grid-template-columns:1fr 1fr}}@media (prefers-reduced-motion:reduce){.tese-tier,.card,.spin{animation:none!important}}.print-only{display:none}@media print{@page{size:A4;margin:10mm}*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}.bg{padding:0;min-height:0}.no-print,.nav-mini,.search-box form,.btn:not(.keep),.steps,#miss,#soft,#result{display:none!important}.print-only{display:block!important}.tese-tier,.card,.spin{animation:none!important}.tese-tier,.plan,.regime,.pro-note,.warn,.block,.card-head,.stats{break-inside:avoid;page-break-inside:avoid}.glass{break-inside:auto;page-break-inside:auto}#info-view .glass{break-inside:auto}.print-kicker{break-after:avoid;page-break-after:avoid}#print-lit{break-before:page;page-break-before:always}#print-lit .card{animation:none!important;break-inside:auto}.wrap{max-width:none}.print-section{margin-bottom:14px}}.pro-note{margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(167,139,250,.1);border:1px solid rgba(167,139,250,.35);font-size:13px;line-height:20px;color:var(--ink)}.pro-note strong{color:var(--violet);display:block;margin-bottom:2px}.print-kicker{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:600;margin:0 0 8px}.items-what{display:flex;flex-direction:column;gap:8px;margin:0 0 14px}.items-what p{font-size:14px;line-height:20px}#errbox{display:none;margin:0 0 12px;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,107,133,.5);background:rgba(255,107,133,.12);color:var(--ink);font-size:14px;line-height:20px}#errbox.on{display:block}.lite-banner{margin:0 0 14px;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,200,87,.35);background:rgba(255,200,87,.08);font-size:13px;line-height:20px;color:var(--ink)}.logo-mark{width:28px;height:28px;display:inline-block;vertical-align:middle;margin-right:8px}.indikator{display:inline-block;margin:6px 0 0;font-size:12px;line-height:16px;font-weight:650;color:var(--amber)}.parts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}.part{background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:10px}.part .pname{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);font-weight:650;margin:0 0 4px}.part .pscore{font-size:16px;font-weight:700;line-height:20px}.part .preason{font-size:12px;line-height:17px;color:var(--muted);margin-top:4px}.part.miss .pscore{color:var(--faint);font-size:13px;font-weight:650}.uv{display:inline-block;margin-left:6px;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--amber);border:1px solid rgba(255,200,87,.45);border-radius:999px;padding:1px 6px;vertical-align:middle}.coin-risk{margin:0 0 14px;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,107,133,.35);background:rgba(255,107,133,.08)}.coin-risk .cr-num{font-size:1.25rem;font-weight:700;letter-spacing:-.02em}.coin-risk p{font-size:13px;line-height:18px;color:var(--muted);margin-top:4px}.stamp,.src{font-size:12px;line-height:18px;color:var(--faint);margin:0}.stamp{margin-top:10px}.preview-box,.feed-box{margin:12px 0}.preview-list{display:flex;flex-direction:column;gap:0;margin-top:8px}.preview-row{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:10px 0;border-top:1px solid rgba(255,255,255,.08);cursor:pointer;background:transparent;border-left:0;border-right:0;border-bottom:0;width:100%;text-align:left;color:inherit;font:inherit}.preview-row:first-child{border-top:0}.preview-row .ptick{font-weight:700}.preview-row .ps{margin-left:auto;font-weight:650}.preview-detail{padding:0 0 12px;border-top:0}.feed-settings{margin:10px 0;padding:12px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}.feed-settings .row{margin-top:8px}input[type=time]{font:inherit;font-size:16px;color:var(--ink);background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px;color-scheme:dark}.feed-locked{margin-top:10px;padding:12px;border-radius:12px;border:1px dashed rgba(167,139,250,.45);background:rgba(167,139,250,.08)}.feed-item{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:8px 0;border-top:1px solid rgba(255,255,255,.08)}.time-on{border-color:var(--cyan)!important;box-shadow:0 0 12px rgba(34,211,238,.25)}.demo-status,.change-log{margin:0 0 14px;padding:12px 14px;border-radius:16px;border:1px solid rgba(34,211,238,.35);background:rgba(34,211,238,.08)}.change-log{border-color:rgba(167,139,250,.35);background:rgba(167,139,250,.08)}.demo-status>summary,.change-log>summary{cursor:pointer;font-weight:650;font-size:15px;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}.demo-status>summary::-webkit-details-marker,.change-log>summary::-webkit-details-marker{display:none}.demo-status>summary::after,.change-log>summary::after{content:"▾";color:var(--cyan);font-size:14px}.demo-status[open]>summary::after,.change-log[open]>summary::after{content:"▴"}.demo-status .body,.change-log .body{margin-top:10px}.demo-status p,.change-log p,.change-log li{font-size:13px;line-height:20px;color:var(--muted);margin:0 0 8px}.demo-status a.demo-url{color:var(--cyan);font-weight:650;word-break:break-all}.demo-status a.btn-link{display:inline-block;margin:2px 0 10px;padding:12px 16px;border-radius:12px;background:linear-gradient(135deg,var(--cyan),#0891B2);color:var(--dark);text-decoration:none;font-weight:650}.change-log ul{margin:0;padding:0 0 0 18px}.change-log li{margin:0 0 6px}@media print{.demo-status,.change-log{break-inside:avoid}}html{background:#05060d} .bg{background:radial-gradient(600px 400px at 90% 0%,rgba(0,255,170,.16),transparent 60%), radial-gradient(500px 400px at 0% 100%,rgba(200,75,255,.16),transparent 60%), linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px, linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px, #05060d} .coin-mark{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#05060d;background:linear-gradient(135deg,#00ffaa,#00b3ff);box-shadow:0 0 14px #00ffaa88;margin-right:8px;vertical-align:middle} h1 .g,h2 .g{background:linear-gradient(90deg,#00ffaa,#00b3ff,#c84bff);-webkit-background-clip:text;background-clip:text;color:transparent} .glass{background:#0c0f1fcc;border-color:#1d2340} .btn{background:linear-gradient(135deg,#00ffaa,#00b3ff);box-shadow:0 0 16px #00ffaa44} .strat-toggle{margin-top:12px;padding:14px;border-radius:16px;border:1px solid #c84bff55;background:#0c0f1f;box-shadow:0 0 20px #c84bff22} .strat-toggle .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center} .sw{width:56px;height:30px;border-radius:999px;background:#1d2340;border:1px solid #1d2340;position:relative;flex-shrink:0;cursor:pointer;padding:0} .sw:after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#e8ecff;transition:left .2s} .sw.on{background:#00ffaa;border-color:#00ffaa;box-shadow:0 0 14px #00ffaa} .sw.on:after{left:29px;background:#05060d} .coming{margin-left:auto;font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#ffd84d;border:1px solid #ffd84d;border-radius:8px;padding:3px 8px} .legal-note{margin:12px 0;padding:14px 16px;border-radius:16px;background:#1a0710;border:1px solid #ff3d6e88;box-shadow:0 0 18px #ff3d6e22;font-size:13px;line-height:20px;color:#e8ecff} .legal-note b{color:#ff6f91} .strat-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px} .strat-tabs button{font:inherit;font-size:13px;font-weight:650;padding:8px 12px;border-radius:999px;border:1px solid #1d2340;background:#0c0f1f;color:#9aa3c7;cursor:pointer} .strat-tabs button.on{color:#05060d;background:#00ffaa;border-color:#00ffaa;box-shadow:0 0 12px #00ffaa66} .alert-card,.log-row,.paper-box{background:#0c0f1f;border:1px solid #1d2340;border-radius:14px;padding:12px 14px;margin:0 0 10px;position:relative} .alert-card:before,.log-row:before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:3px;background:var(--c,#00ffaa);box-shadow:0 0 8px var(--c,#00ffaa)} .kicker{font-family:ui-monospace,Menlo,monospace;font-size:11px;color:var(--c,#00ffaa);margin-bottom:4px} .sim-badge{display:inline-block;font-weight:700;font-size:11px;letter-spacing:.08em;color:#ffd84d;border:1px solid #ffd84d;border-radius:8px;padding:3px 8px} .chart-wrap{margin:0 0 14px} .chart-wrap svg{width:100%;height:140px;display:block;background:#080a14;border-radius:12px;border:1px solid #1d2340} .chart-caption{font-size:12px;line-height:18px;color:#9aa3c7;margin-top:6px} #strategi-nav{display:none} #strategi-nav.show{display:inline-flex}</style>
+  <script>
+  window.onerror=function(m){try{var b=document.getElementById("errbox");if(!b)return;b.hidden=false;b.className="on";b.textContent=String(m||"Det oppsto en feil.");}catch(e){}};
+  window.addEventListener("unhandledrejection",function(ev){try{window.onerror((ev.reason&&ev.reason.message)||ev.reason||"Feil");}catch(e){}});
+  </script>
+<style>
+.demo-ribbon{position:sticky;top:0;z-index:50;text-align:center;font-weight:800;letter-spacing:.06em;font-size:12px;padding:6px 8px;background:#ffd84d;color:#05060d}
+.demo-intro{margin:12px 0}
+.demo-stat{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 6px}
+.demo-stat div{border:1px solid #00b3ff44;border-radius:12px;padding:8px 4px;text-align:center}
+.demo-stat b{display:block;font-size:20px;color:#00ffaa}.demo-stat span{font-size:11px;color:#9aa3c7}
+.glass.card,#stab-varsler,#stab-grafer,#stab-logg,#stab-paper,#preview-list{position:relative}
+.glass.card::before,#stab-varsler::before,#stab-grafer::before,#stab-logg::before,#stab-paper::before,#preview-list::before{content:"DEMO · eksempeldata";display:inline-block;font-size:10px;font-weight:800;letter-spacing:.06em;color:#05060d;background:#ffd84d;border-radius:6px;padding:2px 6px;margin-bottom:6px}
+</style>
+</head>
+<body>
+  <!-- Tese-appen DEMO (eksempeldata) -->
+  <script type="application/json" id="tese-meta">{"appVersion":"v2.4","dataVersion":"2026-11-30","snapshot":"30. november 2026 kl. 07:33 (Oslo)","cryptoCount":24,"stockCount":15,"fullCryptoCount":17203,"fullStockCount":4311,"lite":true,"updateUrl":null,"note":"DEMO: eksempeldata"}</script>
+
+  <div class="bg">
+    <div class="wrap" id="app">
+      <div id="update-banner" role="status"></div>
+      <div id="errbox" hidden></div>
+      <noscript>
+        <div class="lite-banner">JavaScript er slått av. Du kan lese infosiden, profilen og planene under, men søk og tesekort krever at JavaScript er på. DEMO: 24 mynter og 15 aksjer som eksempeldata fra snapshot 30.11.2026. Ikke live data.</div>
+        <style>#splash-view{display:none!important}#info-view,#profile-view,#plan-view,#app-view,#strategi-view{display:block!important}#stab-varsler,#stab-grafer,#stab-logg,#stab-paper{display:block!important}#steps{display:flex!important}.print-only{display:none!important}</style>
+      </noscript>
+
+      <header class="top">
+        <div>
+          <p class="eyebrow">DEMO · v2.4 · eksempeldata</p>
+          <h1><span class="coin-mark" aria-hidden="true">T</span>Tese-dashboard</h1>
+        </div>
+        <p class="meta"><span id="as-of">Snapshot 30. november 2026 kl. 07:33 (Oslo)</span><br>DEMO · 24 mynter · 15 aksjer · eksempeldata</p>
+      </header>
+
+
+      <div class="demo-ribbon" role="note">DEMO · eksempeldata · ingen ekte penger</div>
+      <section class="glass demo-intro" id="demo-intro">
+        <p class="eyebrow">Tese-appen · DEMO</p>
+        <h2 style="margin:4px 0 8px">Velkommen til en demo av Tese-appen</h2>
+        <p>Dette er en demo av Tese-appen, et research-verktøy for krypto og aksjer. Et trygt research-verktøy som er enkelt å bruke.</p>
+        <p>Alt du ser er eksempeldata fra ett snapshot (30.11.2026). Ingen live priser, ingen innlogging, ingen betaling og ingen ekte penger.</p>
+        <p>Du kan slå Strategi-pakken av og på under. Det gjelder bare din egen nettleser, og lagres bare der.</p>
+        <p class="faint">Dette er en demo. Dette er opplæring, ikke investeringsråd.</p>
+        <div class="demo-stat" id="demo-stat" aria-live="polite">
+          <div><b id="ds-crypto">24</b><span>Krypto</span></div>
+          <div><b id="ds-stocks">15</b><span>Aksjer</span></div>
+          <div><b id="ds-theses">5</b><span>Teser</span></div>
+          <div><b id="ds-flag">AV</b><span>Strategi</span></div>
+        </div>
+        <p class="faint" id="ds-note">Status: DEMO · eksempeldata fra snapshot 30. november 2026 kl. 07:33 (Oslo).</p>
+        <div class="strat-toggle demo-toggle">
+          <div class="row">
+            <button type="button" class="sw" id="demo-sw" role="switch" aria-checked="false" aria-label="Strategi-pakken (demo)"></button>
+            <b>Strategi-pakken</b>
+            <span class="coming">COMING SOON</span>
+          </div>
+          <p class="muted" id="demo-sw-msg" style="margin-top:6px">Av som standard. Slå på for å se Varsler, Grafer, Åpen logg og Papirportefølje.</p>
+        </div>
+      </section>
+
+      
+
+      <ol class="steps" id="steps" aria-label="Steg 1 av 4">
+        <li class="step cur" data-n="1"><span class="dot">1</span><span class="lbl">Info</span></li>
+        <li class="step" data-n="2"><span class="dot">2</span><span class="lbl">Profil</span></li>
+        <li class="step" data-n="3"><span class="dot">3</span><span class="lbl">Plan</span></li>
+        <li class="step" data-n="4"><span class="dot">4</span><span class="lbl">Søk</span></li>
+      </ol>
+
+      <section id="splash-view" class="splash hidden">
+        <div class="spin" aria-hidden="true"></div>
+        <p id="splash-msg">Laster markedssnapshot…</p>
+      </section>
+
+      <section id="info-view" class="print-section">
+        <p class="print-kicker print-only">Steg 1 · Info</p>
+        <div class="glass stack">
+          <p class="eyebrow">Om appen</p>
+          <h2>Et trygt research-verktøy som er enkelt å bruke</h2>
+          <p class="lead">Du skriver inn en mynt eller en Nasdaq-aksje og får et tesekort: score, kjøpsnivå, bruddsignal, risiko, risk on eller risk off, gode og dårlige inngangspunkter, og korte grunner for og imot et kjøp.</p>
+          <p>Teseappen gjør markedssnapshotet om til et enkelt tesekort.</p>
+          <p class="lite-banner" id="lite-note">DEMO: 24 mynter og 15 aksjer som eksempeldata fra snapshot 30.11.2026. Ikke live data.</p>
+          <p class="eyebrow">Slik leser du en tese</p>
+          <p class="muted">Score går fra 0 til 100. Nivåene lyser opp ett om gangen.</p>
+          <div class="tiers" id="tier-ladder">
+            <div class="tese-tier" style="animation-delay:0s;border:1px solid #5CFFB066;background:#5CFFB014"><p class="range" style="color:#5CFFB0">82–100</p><b>High conviction</b><span>Det sterkeste kjøpet.</span></div>
+            <div class="tese-tier" style="animation-delay:1.2s;border:1px solid #34E89A66;background:#34E89A14"><p class="range" style="color:#34E89A">68–81</p><b>Buy</b><span>Et godt kjøp.</span></div>
+            <div class="tese-tier" style="animation-delay:2.4s;border:1px solid #22D3EE66;background:#22D3EE14"><p class="range" style="color:#22D3EE">54–67</p><b>Starter</b><span>En liten startposisjon, helst på eller under kjøpsnivået — ikke en full posisjon.</span></div>
+            <div class="tese-tier" style="animation-delay:3.6s;border:1px solid #FFC85766;background:#FFC85714"><p class="range" style="color:#FFC857">40–53</p><b>Watchlist</b><span>Følg med, men ikke kjøp ennå.</span></div>
+            <div class="tese-tier" style="animation-delay:4.8s;border:1px solid #FF6B8566;background:#FF6B8514"><p class="range" style="color:#FF6B85">0–39</p><b>Pass</b><span>Ikke kjøp.</span></div>
+          </div>
+          <div class="terms">
+            <div class="term"><span class="tag" style="color:#34E89A;background:rgba(52,232,154,.14);border:1px solid rgba(52,232,154,.45)">Kjøpsnivå</span><p>Prisen tesen mener er god å kjøpe på eller under.</p></div>
+            <div class="term"><span class="tag" style="color:#FF6B85;background:rgba(255,107,133,.14);border:1px solid rgba(255,107,133,.45)">Bruddsignal</span><p>Hvis dette skjer, er tesen feil.</p></div>
+            <div class="term"><span class="tag" style="color:#FFC857;background:rgba(255,200,87,.14);border:1px solid rgba(255,200,87,.45)">Risk on / risk off</span><p>Om markedet tar risiko, eller flykter til trygghet.</p></div>
+            <div class="term"><span class="tag" style="color:#34E89A;background:rgba(52,232,154,.14);border:1px solid rgba(52,232,154,.45)">LAV</span><p>Gode inngangspunkter. Lav pris, bedre tidspunkt.</p></div>
+            <div class="term"><span class="tag" style="color:#FF6B85;background:rgba(255,107,133,.14);border:1px solid rgba(255,107,133,.45)">HØY</span><p>Dårlige inngangspunkter. Høy pris, dårligere tidspunkt.</p></div>
+            <div class="term"><span class="tag" style="color:#22D3EE;background:rgba(34,211,238,.14);border:1px solid rgba(34,211,238,.45)">Hvorfor kjøpe / ikke</span><p>Korte grunner for og imot et kjøp nå.</p></div>
+          </div>
+          <p class="eyebrow">Slik bruker du den</p>
+          <ol class="howto">
+            <li>Sjekk markedet først.</li>
+            <li>Se score og nivå. Under 54 betyr: ikke kjøp ennå.</li>
+            <li>Vent på LAV sone, aldri HØY.</li>
+            <li>Les hvorfor ikke, og hold posisjonen liten.</li>
+          </ol>
+          <p class="muted">Tesene merket Thesis Book er dine lagrede analyser. De andre er automatiske teser fra markedssnapshotet 30. november 2026 kl. 07:33 (Oslo), ikke fra Thesis Book.</p>
+          <p>Scoren vises i fire deler med en kort begrunnelse: momentum, likviditet, stabilitet og avstand til kjøpsnivå. Hver mynt har også sin egen risikoscore, atskilt fra markedets risk on/off. Tesekortet har tidspunkt og kilde. Felt som er automatiske, merkes uverifisert. Øverst på søkesiden kan du forhåndsvise de største myntene uten å bruke en gratis tese. Ubegrenset/Premium får en daglig feed av lagrede teser til et klokkeslett du velger.</p>
+          <div class="warn">
+            <p><strong>Dette er opplæring, ikke investeringsråd.</strong></p>
+            <p>Ingenting er garantert trygt, og du kan tape penger.</p>
+          </div>
+          <p class="note no-print">Åpne filen i nettleseren på telefonen og velg «Legg til på startskjermen» for å ha den på dashbordet. Den virker uten nett etter at den er åpnet.</p>
+          <button type="button" class="btn no-print" id="to-profile">Fortsett – lag profil →</button>
+        </div>
+      </section>
+
+      <section id="profile-view" class="hidden print-section">
+        <p class="print-kicker print-only">Steg 2 · Profil</p>
+        <div class="glass stack">
+          <p class="eyebrow">Steg 2 av 4</p>
+          <h2>Lag profilen din</h2>
+          <p class="lead">Navn er nok for å komme i gang. E-post er valgfritt. Profilen lagres bare på denne enheten.</p>
+          <label class="field"><span>Navn eller brukernavn</span>
+            <input class="input" id="name" type="text" autocomplete="nickname" maxlength="80" placeholder="F.eks. Amra">
+          </label>
+          <label class="field"><span>E-post (valgfritt)</span>
+            <input class="input" id="email" type="email" autocomplete="email" placeholder="valgfritt">
+          </label>
+          <p class="err hidden" id="profile-err"></p>
+          <p class="note">I den ferdige appen kan du logge inn med passord, Google eller Apple. Her finnes ingen passordfelt, og innloggingen kommer senere.</p>
+          <button type="button" class="btn no-print" id="to-plan">Fortsett til valg av plan →</button>
+        </div>
+      </section>
+
+      <section id="plan-view" class="hidden print-section">
+        <p class="print-kicker print-only">Steg 3 · Velg plan</p>
+        <div class="glass" style="text-align:center;margin-bottom:12px">
+          <p class="eyebrow">Steg 3 av 4</p>
+          <h2>Velg plan</h2>
+          <p class="lead">Start gratis med 3 fulle teser i måneden. Du kan oppgradere når du vil – eller aldri.</p>
+        </div>
+        <div class="plans" role="radiogroup" aria-label="Velg plan">
+          <div class="plan selected" data-id="free" role="radio" aria-checked="true" tabindex="0">
+            <span class="badge" style="color:#22D3EE;border:1px solid #22D3EE99;background:#22D3EE1c">Start her</span>
+            <p class="eyebrow">Gratis</p>
+            <div class="price">$0</div>
+            <p>3 fulle teser hver måned</p>
+            <div class="pick"><span class="radio">●</span><span>Start her – gratis</span></div>
+          </div>
+          <div class="plan" data-id="thesis_single" role="radio" aria-checked="false" tabindex="0">
+            <p class="eyebrow">Enkelttese</p>
+            <div class="price">$1.99</div>
+            <p>1 tese, utløper aldri</p>
+            <div class="pick"><span class="radio"></span><span>Kommer snart</span></div>
+          </div>
+          <div class="plan" data-id="thesis_pack_5" role="radio" aria-checked="false" tabindex="0">
+            <p class="eyebrow">5-pakke</p>
+            <div class="price">$7.99</div>
+            <p>5 teser, utløper aldri</p>
+            <p class="faint">$1.60 per tese</p>
+            <div class="pick"><span class="radio"></span><span>Kommer snart</span></div>
+          </div>
+          <div class="plan hot" data-id="thesis_pack_10" role="radio" aria-checked="false" tabindex="0">
+            <span class="badge" style="color:#34E89A;border:1px solid #34E89A99;background:#34E89A1c">Best verdi</span>
+            <p class="eyebrow">10-pakke</p>
+            <div class="price">$12.99</div>
+            <p>10 teser, utløper aldri</p>
+            <p class="faint">$1.30 per tese</p>
+            <div class="pick"><span class="radio"></span><span>Kommer snart</span></div>
+          </div>
+          <div class="plan star" data-id="unlimited" role="radio" aria-checked="false" tabindex="0">
+            <span class="badge" style="color:#A78BFA;border:1px solid #A78BFA99;background:#A78BFA1c">Mest populær</span>
+            <p class="eyebrow">Ubegrenset</p>
+            <div class="seg" onclick="event.stopPropagation()">
+              <button type="button" class="on" id="yr-m">Månedlig</button>
+              <button type="button" id="yr-y">Årlig −33 %</button>
+            </div>
+            <div class="price" id="unl-price">$9.99<small>/mnd</small></div>
+            <p class="faint" id="unl-sub">eller $79.99/år (spar 33 %)</p>
+            <p>Ubegrenset antall teser, ferskere data, oppgraderbart dashbord</p>
+            <div class="pro-note">
+              <strong>Pro: Portefølje – kommer senere</strong>
+              Offentlig lommebokadresse, kun lesetilgang. Appen spør aldri etter seed-frase eller private nøkler.
+            </div>
+            <div class="strat-toggle" onclick="event.stopPropagation()">
+              <div class="row">
+                <button type="button" class="sw" id="strat-sw" role="switch" aria-checked="false" aria-label="Strategi-pakken"></button>
+                <b>Strategi-pakken</b>
+                <span class="coming">COMING SOON</span>
+              </div>
+              <p class="muted" style="margin-top:8px">Alpha uten hype – data i stedet for FOMO. I denne demoen er dette en bryter som åpner fanen Strategi, bare for deg. Betaling er ikke slått på.</p>
+              <button type="button" class="btn sm" id="strat-open" style="margin-top:8px;width:auto">Åpne Strategi</button>
+            </div>
+            <div class="pick"><span class="radio"></span><span>Kommer snart</span></div>
+          </div>
+        </div>
+        <div class="glass ctabar" style="margin-top:12px">
+          <p class="faint" id="plan-note">Ingen kort trengs. 3 nye teser hver måned.</p>
+          <button type="button" class="btn no-print" id="plan-cta">Start gratis →</button>
+          <p class="faint" style="text-align:center">Du kan bytte plan senere. Betaling er ikke slått på.</p>
+        </div>
+        <div class="glass" style="margin-top:12px">
+          <p class="eyebrow" style="margin-bottom:8px">Alle planer har</p>
+          <p>✓ Fullt tesekort: score, kjøpsnivå, bruddsignal, risiko, LAV/HØY-inngang, hvorfor kjøpe / hvorfor ikke</p>
+          <p>✓ Markedsregime (risk on / risk off)</p>
+          <p>✓ DEMO: 24 mynter og 15 aksjer som eksempeldata fra snapshot 30.11.2026. Ikke live data.</p>
+          <p class="faint" style="margin-top:10px">Privat beta: kjøp er ikke aktivert ennå. Ingen kortfelt her.</p>
+          <p class="faint">Dette er opplæring, ikke investeringsråd.</p>
+        </div>
+      </section>
+
+      <section id="app-view" class="hidden print-section">
+        <p class="print-kicker print-only">Steg 4 · Søk</p>
+        <nav class="nav-mini no-print">
+          <button type="button" class="btn ghost sm" data-goto="info">Om appen</button>
+          <button type="button" class="btn ghost sm" data-goto="plan">Priser</button>
+          <button type="button" class="btn ghost sm" id="strategi-nav" data-goto="strategi">Strategi</button>
+          <span class="faint" style="margin-left:auto" id="who"></span>
+        </nav>
+
+        <div class="glass search-box no-print">
+          <p class="eyebrow">Søk</p>
+          <h2 style="margin:4px 0 10px">Hvilken coin eller aksje vil du ha en tese på?</h2>
+          <div id="search-form">
+            <input class="input big" id="q" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="Søk mynt eller Nasdaq-aksje…" aria-label="Søk etter mynt eller aksje">
+            <button class="btn" type="button" id="search-btn">Lag tese</button>
+          </div>
+          <p class="quota" id="quota"><strong>3</strong> av 3 gratis teser igjen denne måneden</p>
+          <p class="again hidden" id="again">Allerede åpnet denne måneden – ingen ny tese brukt.</p>
+        </div>
+
+
+        <div class="glass preview-box" id="preview-box">
+          <p class="eyebrow">Gratis forhåndsvisning</p>
+          <h2 style="margin:4px 0 8px">Store mynter – uten å bruke en tese</h2>
+          <p class="muted">Topp 10 etter markedsverdi, pluss LIT hvis den ikke er blant de ti. Bare det å åpne en full tese teller på kvoten.</p>
+          <div id="preview-list"></div>
+        </div>
+
+        <div class="glass feed-box" id="feed-box">
+          <span class="badge" style="color:#A78BFA;border:1px solid #A78BFA99;background:#A78BFA1c">Ubegrenset / Premium</span>
+          <p class="eyebrow" style="margin-top:8px">Lagrede teser</p>
+          <h2 style="margin:4px 0 8px">Daglig tese-feed</h2>
+          <p class="muted" id="feed-next">Neste levering: i dag kl. 09:00</p>
+          <p class="note">I denne testfilen er det ingen push-varsling. Ekte levering til valgt tid kommer i server- eller appversjonen. Feeden bygges fra snapshotet, ikke fra live-priser.</p>
+          <div class="feed-settings" id="feed-settings">
+            <p class="eyebrow">Leveringstid (Europe/Oslo)</p>
+            <div class="row">
+              <button type="button" class="btn ghost sm time-on" data-time="09:00">09:00</button>
+              <button type="button" class="btn ghost sm" data-time="20:00">20:00</button>
+              <label class="field" style="margin:0"><span>Eget tidspunkt</span>
+                <input type="time" id="feed-time" value="09:00" aria-label="Velg leveringstid">
+              </label>
+            </div>
+          </div>
+          <div class="feed-locked" id="feed-locked">
+            <p><strong>Feeden inngår i Ubegrenset / Premium.</strong></p>
+            <p class="muted">Gratis-brukere ser denne forhåndsvisningen. Du kan likevel velge leveringstid. Lagring og daglig oppsummering låses opp med Ubegrenset (kommer snart – betaling er ikke slått på).</p>
+            <p class="muted" style="margin-top:8px">Eksempel: BTC, ETH og andre teser du følger vises her hver dag etter valgt tid.</p>
+            <button type="button" class="btn sm" id="feed-go-plan" style="margin-top:10px">Se Ubegrenset</button>
+          </div>
+          <div id="feed-list"></div>
+        </div>
+
+        <div class="glass regime" aria-label="Markedsregime">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px">
+            <span class="badge-off">RISK OFF</span>
+            <span class="muted" style="font-size:13px">Markedet nå</span>
+          </div>
+          <p style="margin-bottom:10px">Markedet er i risk off-modus per 30. november 2026 kl. 07:19 (Oslo).</p>
+          <div class="facts">
+            <div class="fact"><span class="dot"></span><p>Bitcoin-dominans 58,6 %: pengene søker trygghet i BTC fremfor altcoins.</p></div>
+            <div class="fact"><span class="dot"></span><p>Samlet kryptomarked $2,06 billioner, ned 3,3 % siste 24 timer.</p></div>
+            <div class="fact"><span class="dot"></span><p>Bitcoin ned 22 % og Ethereum ned 25 % siste 30 dager.</p></div>
+            <div class="fact"><span class="dot"></span><p>Store altcoins svake: Solana ned 25 %, NEAR ned 30 %, AERO ned 38 % siste 30 dager.</p></div>
+          </div>
+          <p>I risk off er det lurt å være tålmodig, kjøpe bare i de lave sonene og holde posisjonene små.</p>
+        </div>
+
+        <div class="glass miss hidden" id="miss" role="status"></div>
+        <div class="glass soft hidden" id="soft" role="status">
+          <h2>Du har brukt månedens 3 gratis teser</h2>
+          <p class="lead">Lagrede teser ligger der fortsatt. Gratis-tesene fornyes den 1. – eller lås opp flere teser nå. Dette er ikke en betalingsmur.</p>
+          <div class="row">
+            <button type="button" class="btn sm" id="unlock">Lås opp flere teser</button>
+            <button type="button" class="btn ghost sm" id="later">Kanskje senere</button>
+          </div>
+        </div>
+        <div id="result"></div>
+        <div id="print-lit" class="print-only"></div>
+      </section>
+
+
+      <section id="strategi-view" class="hidden print-section">
+        <p class="print-kicker print-only">Strategi-pakken</p>
+        <nav class="nav-mini no-print">
+          <button type="button" class="btn ghost sm" data-goto="app">Søk</button>
+          <button type="button" class="btn ghost sm" data-goto="plan">Priser</button>
+        </nav>
+        <div class="glass">
+          <p class="eyebrow">Ubegrenset · add-on</p>
+          <h2>Strategi-pakken<br><span class="g">alpha uten hype</span></h2>
+          <p class="lead">For holdere som vil ha data i stedet for FOMO. Ett add-on, fire verktøy. Ingen shilling, ingen pump-rop og ingen moon-løfter.</p>
+          <div class="legal-note" id="legal-note"><b>NFA // Juridisk:</b> Tese-appen handler aldri ekte penger for deg. Automatisk handel for andre krever konsesjon (MiCA/MiFID). Varsler er generelle og like for alle – informasjon, ikke personlig råd. Ingen egen token.</div>
+          <div class="strat-tabs" role="tablist">
+            <button type="button" class="on" data-stab="varsler" role="tab">Varsler</button>
+            <button type="button" data-stab="grafer" role="tab">Grafer</button>
+            <button type="button" data-stab="logg" role="tab">Åpen logg</button>
+            <button type="button" data-stab="paper" role="tab">Papirportefølje</button>
+          </div>
+          <div id="stab-varsler">
+            <p class="kicker">// alpha i innboksen</p>
+            <p>Ping når en coin er i et relevant LAV- eller HØY-nivå i dagens snapshot, eller når nivået vises for utvalget. Hvert varsel har begrunnelse, fire delscorer, kilde og tid. Varslene følger leveringstiden du har valgt. Ingen «kjøp nå».</p>
+          </div>
+          <div id="stab-grafer" class="hidden">
+            <p class="kicker">// les chartet som en whale</p>
+            <p>Illustrativ graf fra feltene som finnes i snapshotet. Hvis serien mangler, står det «historikk mangler». Ingen oppdiktede priser.</p>
+          </div>
+          <div id="stab-logg" class="hidden">
+            <p class="kicker">// on-record, ingen cope</p>
+            <p>Alle varsler med dato, pris da og pris nå. Treff og bom står side om side når de kan vurderes. Loggen starter 30.11.2026. Ingen skjulte bags.</p>
+          </div>
+          <div id="stab-paper" class="hidden">
+            <p class="kicker">// degen-modus uten risiko</p>
+            <p>En simulert portefølje som følger LAV-varsler, sammenlignet med å hodle Bitcoin. Merket SIMULERT. Null ekte penger, start i dag.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <p><b>DEMO</b> med eksempeldata. Ingen ekte penger, ingen live data, ingen innlogging.</p>
+        <p>Ingenting er garantert trygt, og du kan tape penger.</p>
+        <p>Dette er en demo. Dette er opplæring, ikke investeringsråd.</p>
+        <p><span id="foot-snap">Snapshot 30. november 2026 kl. 07:33 (Oslo)</span> · Versjon <span id="foot-version">v2.4 · 2026-11-30</span></p>
+      </footer>
+    </div>
+  </div>
+  <script type="application/json" id="tese-mkts">[["BTC","Bitcoin",60052,1.0,-1.8,-22.1,1208307,0,-52.4],["ETH","Ethereum",1670,1.2,-3.0,-25.2,204217,0,-66.2],["BNB","BNB",555.44,0.7,-0.3,-20.8,73051,0,-59.5],["XRP","XRP",0.9434,1.1,1.1,-24.2,59933,0,-74.1],["SOL","Solana",71.82,1.5,0.8,-24.9,42565,0,-75.5],["TRX","TRON",0.2982,-0.8,-2.2,-8.5,28348,0,-30.9],["HYPE","Hyperliquid",67.04,6.3,6.4,-24.4,15936,0,-31.6],["ZEC","Zcash",762.77,5.3,-3.6,-39.6,13022,0,-76.1],["DOGE","Dogecoin",0.0576,2.0,4.1,-23.3,9050,0,-92.1],["LEO","LEO Token",9.15,-0.1,1.4,-3.2,8419,0,-13.8],["XMR","Monero",405.62,-4.7,-19.1,-31.4,7640,0,-49.1],["WBT","WhiteBIT Coin",60.55,1.2,3.3,-18.2,7182,0,-31.1],["LINK","Chainlink",9.11,-1.2,2.5,-19.7,6989,0,-82.7],["ADA","Cardano",0.1443,0.2,-0.1,-25.1,5425,0,-95.3],["XLM","Stellar",0.1218,-0.7,-4.3,-27.9,4323,0,-86.1],["BCH","Bitcoin Cash",209.62,-0.1,5.7,-27.5,4218,0,-94.5],["NEAR","NEAR Protocol",3.0,2.0,-0.4,-30.4,3938,0,-85.3],["LTC","Litecoin",43.58,-0.3,7.8,-21.0,3395,0,-89.4],["CC","Canton",0.0742,2.5,-2.2,-22.8,2977,0,-61.8],["XAUT","Tether Gold",3650,-0.0,1.4,-5.8,2953,0,-33.7],["AVAX","Avalanche",6.41,-0.5,-3.6,-24.5,2865,0,-95.6],["LIT","Lighter",2.87,8.6,19.3,4.5,718,0,-63.4],["SKY","Sky",0.0472,1.6,15.9,-29.0,1098,0,-53.2],["AERO","Aero",0.3835,2.6,-10.1,-37.9,299,0,-51.1],["AAPL","Apple Inc. Common Stock",355.58,0.4,null,null,5167353,1,null],["MSFT","Microsoft Corporation Common Stock",489.93,-1.2,null,null,3638315,1,null],["NVDA","NVIDIA Corporation Common Stock",149.3,-3.9,null,null,3598130,1,null],["GOOGL","Alphabet Inc. Class A Common Stock",273.1,-2.1,null,null,3357491,1,null],["GOOG","Alphabet Inc. Class C Capital Stock",270.98,-2.0,null,null,3331428,1,null],["AMZN","Amazon.com Inc. Common Stock",244.43,-3.1,null,null,2643055,1,null],["SPCX","Space Exploration Technologies Corp. Class A Common Stock",127.44,1.3,null,null,1730771,1,null],["META","Meta Platforms Inc. Class A Common Stock",609.89,3.4,null,null,1559026,1,null],["TSLA","Tesla Inc. Common Stock",380.14,-1.2,null,null,1502601,1,null],["AVGO","Broadcom Inc. Common Stock",300.86,-0.1,null,null,1436194,1,null],["ANT","Anthropic PBC Class A Common Stock",82.79,1.1,null,null,1094454,1,null],["WMT","Walmart Inc. Common Stock",131.94,-0.3,null,null,1046778,1,null],["SKHY","SK hynix Inc. American Depositary Shares",111.14,-0.8,null,null,810061,1,null],["MU","Micron Technology Inc. Common Stock",601.25,-4.5,null,null,681065,1,null],["AMD","Advanced Micro Devices Inc. Common Stock",406.03,-1.8,null,null,672515,1,null]]</script>
+  <script>(function () {
+"use strict";
+var INK = "#F4F7FB", CYAN = "#22D3EE", GREEN = "#34E89A", RED = "#FF6B85", AMBER = "#FFC857", HIGH = "#5CFFB0";
+var SNAPSHOT = "30. november 2026 kl. 07:33 (Oslo)";
+var DATA_VERSION = "2026-11-30";
+var APP_VERSION = "v2.4";
+var UPDATE_URL = null;
+var FREE_PER_MONTH = 3;
+var LS_PROFILE = "tese-dash-v2-profile";
+var LS_ONBOARD = "tese-dash-v2-onboarded";
+var LS_INTEREST = "tese-dash-v2-interest";
+var CIRC = 2 * Math.PI * 34;
+var REGIME = {
+label: "RISK OFF",
+text: "Markedet er i risk off-modus per 30. november 2026 kl. 07:19 (Oslo).",
+facts: [
+"Bitcoin-dominans 58,6 %: pengene søker trygghet i BTC fremfor altcoins.",
+"Samlet kryptomarked $2,06 billioner, ned 3,3 % siste 24 timer.",
+"Bitcoin ned 22 % og Ethereum ned 25 % siste 30 dager.",
+"Store altcoins svake: Solana ned 25 %, NEAR ned 30 %, AERO ned 38 % siste 30 dager."
+],
+meaning: "I risk off er det lurt å være tålmodig, kjøpe bare i de lave sonene og holde posisjonene små."
+};
+var TIERS = [
+{ range: "82–100", name: "High conviction", meaning: "Det sterkeste kjøpet.", color: HIGH },
+{ range: "68–81", name: "Buy", meaning: "Et godt kjøp.", color: GREEN },
+{ range: "54–67", name: "Starter", meaning: "En liten startposisjon, helst på eller under kjøpsnivået — ikke en full posisjon.", color: CYAN },
+{ range: "40–53", name: "Watchlist", meaning: "Følg med, men ikke kjøp ennå.", color: AMBER },
+{ range: "0–39", name: "Pass", meaning: "Ikke kjøp.", color: RED }
+];
+var BOOK = [{"ticker":"BTC","name":"Bitcoin","aliases":["btc","bitcoin"],"score":41,"tier":"Watchlist","price":"$59,958","buy":"$32,800","risk":"Middels","goodEntry":["LAV (god): $55,000–53,400, sone II","LAV (best): $32,800 eller under, tesens kjøpsnivå"],"badEntry":["HØY (dårlig): over $68,400, sone III, jakter på toppen","HØY (svak): $60,000–58,500, sone I, der prisen er nå"],"whyBuy":["Størst og mest etablert, og er første valg når markedet søker trygghet.","Prisen har falt 22 % på en måned, så den er nærmere de gode sonene."],"whyNot":["Prisen er fortsatt langt over tesens kjøpsnivå.","Markedet er i risk off, og fallet kan fortsette."],"summary":"Tesen følger pris, dominans, ETF-strømmer, hashrate og makro. Scoren falt fra 44 til 41 ved siste oppdatering. Thesis Book.","breaks":"Daglig sluttkurs under $53,418","next":"Neste sjekk 10. desember","asOf":"Tese 27. november, pris 30. november","kind":"Krypto"},{"ticker":"NEAR","name":"NEAR Protocol","aliases":["near","near protocol"],"score":42,"tier":"Watchlist","price":"$2.98","buy":"$1.74","risk":"Høy","goodEntry":["LAV (god): $1.90–1.70, sone II","LAV (best): $1.74 eller under"],"badEntry":["HØY (dårlig): over $4.10, sone III","HØY (svak): $2.80–2.50, sone I, først etter bekreftelse"],"whyBuy":["Sterk teknologi med sharding (Nightshade) og aktive utviklere.","Prisen er ned 30 % på en måned."],"whyNot":["Hard konkurranse fra Solana og andre L1-er.","Altcoins faller mest i risk off, og prisen er over kjøpsnivået."],"summary":"Layer 1-blokkjede. Tesen ser på TVL, utvikleraktivitet, nyheter og konkurransen mot Solana og andre L1-er. Thesis Book.","breaks":"Pris under $2.50","next":"Neste sjekk 27. desember","asOf":"Tese 27. november, pris 30. november","kind":"Krypto"},{"ticker":"AERO","name":"Aerodrome","aliases":["aero","aerodrome"],"score":40,"tier":"Watchlist","price":"$0.383","buy":"$0.19","risk":"Høy","goodEntry":["LAV (god): $0.23–0.19, sone II","LAV (best): $0.19 eller under"],"badEntry":["HØY (dårlig): over $0.54, sone III","HØY (svak): rundt dagens $0.38, over alle kjøpssoner"],"whyBuy":["Største DEX på Base, med ekte inntekter på $2.04M i uka (19.–25. november).","59,7 % andel av handelen på Base."],"whyNot":["Utvanning på rundt 15 % i året.","Ned 10 % siste uke og 38 % siste måned i et risk off-marked."],"summary":"Den største DEX-en på Base. Tesen følger ukesinntekt, utvanning og Base-andel. Thesis Book.","breaks":"Daglig sluttkurs under $0.28","next":"Ukesinntekt 3. desember","asOf":"Tese 28. november, pris 30. november","kind":"Krypto"},{"ticker":"GOOGL","name":"Alphabet Inc.","aliases":["googl","google","alphabet"],"score":60,"tier":"Starter","price":"$273.10","buy":"$228","risk":"Middels","goodEntry":["LAV (best): $228 eller under, tesens kjøpsnivå for en full posisjon","LAV (god): en liten start er mulig nær 52-ukers bunnen på $262.73 (25. november)"],"badEntry":["HØY (dårlig): over $327.60, basisverdien, jakt på oppsiden","HØY (svak): rundt dagens $273, over det fulle kjøpsnivået"],"whyBuy":["En sterk, lønnsom virksomhet: Cloud +103 % i Q3 og en ordrereserve på 561 mrd dollar.","Prisen er 33 % under toppen på $408.61 og satte 52-ukers bunn 25. november."],"whyNot":["Basisavkastningen er omtrent 9,5 % i året, under målet på 20 %.","Investeringene er svært høye, fri kontantstrøm var negativ i Q3, og CDS satte rekord 25. november."],"summary":"Alphabet er en sterk, lønnsom virksomhet der Cloud-ordrereserven gir synlig vekst, men prisen betaler ikke målet på 20 % i året før investeringene blir til kontantstrøm. Thesis Book.","breaks":"Søkevekst under 10 %, eller daglig sluttkurs under $262.73 uten nyheter","next":"Neste sjekk 4. februar 2027, etter Q4-rapporten 3. februar","asOf":"Tese 27. november, sluttkurs 25. november og snapshot 30. november $273.10","kind":"Aksje"}];
+var MKTS = [];
+var LITE_NOTE = "DEMO: 24 mynter og 15 aksjer som eksempeldata fra snapshot 30.11.2026. Ikke live data.";
+function scoreColor(score) {
+if (score >= 82) return HIGH;
+if (score >= 68) return GREEN;
+if (score >= 54) return CYAN;
+if (score >= 40) return AMBER;
+return RED;
+}
+function tierName(score) {
+if (score >= 82) return "High conviction";
+if (score >= 68) return "Buy";
+if (score >= 54) return "Starter";
+if (score >= 40) return "Watchlist";
+return "Pass";
+}
+function fmtUsd(p) {
+if (p >= 1000) return "$" + p.toLocaleString("en-US", { maximumFractionDigits: 2 });
+if (p >= 1) return "$" + p.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+if (p >= 0.01) return "$" + p.toLocaleString("en-US", { minimumFractionDigits: 3, maximumFractionDigits: 4 });
+if (p >= 0.0001) return "$" + p.toLocaleString("en-US", { maximumFractionDigits: 6 });
+return "$" + Number(p).toPrecision(3);
+}
+function fmtPct(n) {
+var v = Math.abs(n).toLocaleString("nb-NO", { maximumFractionDigits: 1 });
+return (n > 0 ? "+" : n < 0 ? "−" : "") + v + " %";
+}
+function fmtCap(m) {
+if (m >= 1000000) return (m / 1000000).toLocaleString("nb-NO", { maximumFractionDigits: 2 }) + " billioner USD";
+if (m >= 1000) return (m / 1000).toLocaleString("nb-NO", { maximumFractionDigits: 1 }) + " mrd USD";
+if (m >= 1) return m.toLocaleString("nb-NO", { maximumFractionDigits: 1 }) + " mill. USD";
+return (m * 1000).toLocaleString("nb-NO", { maximumFractionDigits: 0 }) + " tusen USD";
+}
+function esc(s) {
+return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function autoScore(row) {
+var d1 = row[3], d7 = row[4], d30 = row[5], m = row[6], k = row[7], ath = row[8];
+var s = 48;
+if (m != null) {
+if (m >= 50000) s += 14;
+else if (m >= 10000) s += 10;
+else if (m >= 2000) s += 8;
+else if (m >= 500) s += 6;
+else if (m >= 100) s += 3;
+else if (m < 1) s -= 18;
+else if (m < 5) s -= 12;
+else if (m < 20) s -= 6;
+} else s -= 4;
+if (d30 != null) {
+if (d30 <= -40) s += 6;
+else if (d30 <= -20) s += 8;
+else if (d30 <= -8) s += 4;
+else if (d30 >= 50) s -= 16;
+else if (d30 >= 20) s -= 10;
+else if (d30 >= 8) s -= 4;
+}
+if (d7 != null) {
+if (d7 > 25) s -= 6;
+else if (d7 > 12) s -= 3;
+else if (d7 < -25) s += 2;
+else if (d7 < -12) s += 3;
+}
+if (d1 != null && Math.abs(d1) > 15) s -= 4;
+if (ath != null) {
+if (ath <= -70) s += 2;
+else if (ath <= -50) s += 4;
+}
+if (k === 1) s -= 5;
+else if (m != null && m >= 50000) s -= 4;
+else s -= 8;
+return Math.max(0, Math.min(100, Math.round(s)));
+}
+function riskOf(row) {
+var m = row[6], d1 = row[3], k = row[7];
+if (k === 0 && (m == null || m < 20)) return "Svært høy";
+if (k === 0 && m < 50) return "Høy";
+if (d1 != null && Math.abs(d1) > 12) return "Høy";
+if (m != null && m >= 10000) return "Middels";
+return "Høy";
+}
+function fromMarket(row) {
+var t = row[0], n = row[1], p = row[2];
+var d1 = row[3], d7 = row[4], d30 = row[5], m = row[6], k = row[7], ath = row[8];
+var score = autoScore(row);
+var buyMul = d30 != null && d30 <= -25 ? 0.75 : 0.55;
+var buy = p * buyMul;
+var lavHi = p * 0.85, lavLo = p * 0.70, hoyBad = p * 1.25;
+var whyBuy = [], whyNot = [];
+if (m != null) whyBuy.push((k === 1 ? "Børsverdi " : "Markedsverdi ") + fmtCap(m) + " i dagens snapshot.");
+if (ath != null && ath <= -40) whyBuy.push("Prisen er " + fmtPct(ath) + " under tidligere topp (ATH).");
+else if (d30 != null && d30 <= -8) whyBuy.push("Prisen er " + fmtPct(d30) + " siste 30 dager, altså nærmere en lavere sone.");
+else if (d1 != null && d1 <= -3) whyBuy.push("Prisen er " + fmtPct(d1) + " siste 24 timer.");
+if (!whyBuy.length) whyBuy.push("Tickeren finnes i dagens markedssnapshot og kan vurderes på LAV sone.");
+whyNot.push("Markedet er i risk off, så det er lurt å vente på LAV sone og holde posisjonen liten.");
+if (d7 != null && d7 >= 12) whyNot.push("Prisen er " + fmtPct(d7) + " siste 7 dager, så den har steget på kort sikt.");
+else if (d30 != null && d30 >= 8) whyNot.push("Prisen er " + fmtPct(d30) + " siste 30 dager, altså ikke i et tydelig fall.");
+else whyNot.push("Dagens pris " + fmtUsd(p) + " ligger over det automatiske kjøpsnivået " + fmtUsd(buy) + ".");
+if (k === 1) whyNot.push("Aksjesonene er laget av dagens kurs, fordi snapshotet bare har dagens endring, ikke 7 og 30 dager.");
+var own = k === 0 && t === "LIT" && n === "Lighter";
+var extra = own ? " Du eier LIT." : "";
+return enrichThesis({
+ticker: t, name: n, aliases: [t.toLowerCase(), n.toLowerCase()],
+score: score, tier: tierName(score), price: fmtUsd(p), buy: fmtUsd(buy),
+risk: riskOf(row),
+goodEntry: ["LAV (god): " + fmtUsd(lavLo) + "–" + fmtUsd(lavHi), "LAV (best): " + fmtUsd(buy) + " eller under, automatisk kjøpsnivå"],
+badEntry: ["HØY (dårlig): over " + fmtUsd(hoyBad), "HØY (svak): rundt dagens " + fmtUsd(p)],
+whyBuy: whyBuy, whyNot: whyNot,
+summary: (k === 1 ? "Automatisk aksjetese" : "Automatisk krypto-tese") + " fra markedssnapshot " + SNAPSHOT + ". Ikke fra Thesis Book." + extra,
+breaks: "Pris under " + fmtUsd(p * 0.65) + " i snapshot-reglene, eller tesens grunnlag endres vesentlig",
+next: "Oppdater når neste live-snapshot kommer",
+asOf: "Automatisk tese, snapshot " + SNAPSHOT,
+kind: k === 1 ? "Aksje" : "Krypto",
+auto: true, own: own
+}, row);
+}
+function curatedHit(q) {
+var k = q.trim().toLowerCase();
+if (!k) return null;
+for (var i = 0; i < BOOK.length; i++) {
+var t = BOOK[i];
+if (t.ticker.toLowerCase() === k || (t.aliases && t.aliases.indexOf(k) !== -1)) return t;
+}
+return null;
+}
+function marketHits(q) {
+var k = q.trim().toLowerCase();
+if (!k || !MKTS.length) return [];
+var exact = [], named = [];
+for (var i = 0; i < MKTS.length; i++) {
+var row = MKTS[i];
+if (String(row[0]).toLowerCase() === k) exact.push(row);
+else if (String(row[1]).toLowerCase() === k) named.push(row);
+}
+var pool = exact.length ? exact : named;
+pool.sort(function (a, b) { return (b[6] || 0) - (a[6] || 0); });
+return pool;
+}
+var memStore = {};
+function storeGet(k) {
+try { var v = localStorage.getItem(k); return v; } catch (e) { return memStore[k] == null ? null : memStore[k]; }
+}
+function storeSet(k, v) {
+try { localStorage.setItem(k, v); memStore[k] = v; } catch (e) { memStore[k] = v; }
+}
+function monthKey() {
+try {
+return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Oslo", year: "numeric", month: "2-digit" }).format(new Date()).slice(0, 7);
+} catch (e) { return new Date().toISOString().slice(0, 7); }
+}
+function uid() {
+var p = loadProfile();
+return p && p.username ? p.username.trim().toLowerCase() : "anon";
+}
+function freeKey() { return "tese-free-v2:" + uid() + ":" + monthKey(); }
+function unlockedKey() { return "tese-unlocked-v2:" + uid() + ":" + monthKey(); }
+function loadFreeUsed() {
+try { var n = parseInt(storeGet(freeKey()) || "0", 10); return isFinite(n) && n > 0 ? n : 0; } catch (e) { return 0; }
+}
+function loadUnlocked() {
+try { return JSON.parse(storeGet(unlockedKey()) || "[]"); } catch (e) { return []; }
+}
+function saveEnt(used, unlocked) {
+try { storeSet(freeKey(), String(used)); storeSet(unlockedKey(), JSON.stringify(unlocked)); } catch (e) {}
+}
+function loadProfile() {
+try { return JSON.parse(storeGet(LS_PROFILE) || "null"); } catch (e) { return null; }
+}
+function writeProfile(p) {
+try { storeSet(LS_PROFILE, JSON.stringify(p)); return true; } catch (e) { return false; }
+}
+function isOnboarded() {
+try { return storeGet(LS_ONBOARD) === "1" && !!loadProfile(); } catch (e) { return false; }
+}
+function assetKey(t) { return t.ticker + "|" + t.name; }
+var state = {
+phase: "splash",
+profile: null,
+plan: "free",
+yearly: false,
+interest: null,
+q: "",
+active: null,
+alts: [],
+miss: "",
+freeUsed: 0,
+unlocked: [],
+again: false,
+limit: false,
+ready: false,
+loadErr: ""
+};
+function $(id) { return document.getElementById(id); }
+function showPhase(name) {
+state.phase = name;
+["splash","info","profile","plan","app","strategi"].forEach(function (p) {
+var el = $(p + "-view");
+if (el) el.classList.toggle("hidden", p !== name);
+});
+var steps = $("steps");
+if (steps) steps.classList.toggle("hidden", name === "app" || name === "splash" || name === "strategi");
+document.querySelectorAll(".step").forEach(function (s) {
+var n = Number(s.getAttribute("data-n"));
+var cur = { info: 1, profile: 2, plan: 3, app: 4 }[name] || 0;
+s.classList.toggle("cur", n === cur);
+s.classList.toggle("done", n < cur);
+});
+if (name === "app") { renderQuota(); setTimeout(function () { var i = $("q"); if (i) i.focus(); }, 50); }
+window.scrollTo(0, 0);
+}
+function renderQuota() {
+var el = $("quota");
+if (!el) return;
+var left = Math.max(0, FREE_PER_MONTH - state.freeUsed);
+el.className = "quota" + (left === 0 ? " empty" : left === 1 ? " low" : "");
+if (left > 0) el.innerHTML = "<strong>" + left + "</strong> av " + FREE_PER_MONTH + " gratis teser igjen denne måneden";
+else el.innerHTML = "<strong>0</strong> av " + FREE_PER_MONTH + " gratis teser igjen denne måneden";
+}
+function entryItems(items, kind, tagged) {
+var tag = kind === "low" ? "LAV" : "HØY";
+var pill = kind === "low" ? "lav-pill" : "hoy-pill";
+return items.map(function (item) {
+var mark = tagged ? '<span class="' + pill + '">' + tag + "</span>" : '<span class="item-dot ' + kind + '"></span>';
+return '<div class="item">' + mark + "<p>" + esc(item) + "</p></div>";
+}).join("");
+}
+function cardHtml(t) {
+var tone = scoreColor(t.score);
+var dash = (t.score / 100) * CIRC;
+var stats = [
+{ label: "Score", value: t.score + "/100", color: tone },
+{ label: "Nivå", value: t.tier, color: tone },
+{ label: "Markedet", value: REGIME.label, color: RED },
+{ label: "Risiko", value: t.risk || "—", color: t.risk === "Svært høy" || t.risk === "Høy" ? RED : t.risk === "Lav" ? GREEN : AMBER },
+{ label: "Pris nå", value: t.price, color: INK },
+{ label: "Kjøp på eller under", value: t.buy + (t.unverifiedBuy ? " · uverifisert" : ""), color: GREEN },
+{ label: "Bruddsignal", value: t.breaks, color: INK },
+{ label: "Neste", value: t.next, color: INK },
+{ label: "Data", value: t.asOf, color: INK }
+];
+return (
+'<article class="glass card" style="border:1px solid ' + tone + "44;box-shadow:0 18px 40px rgba(0,0,0,.35),0 0 28px " + tone + '22">' +
+'<div class="card-head">' +
+'<div class="ring-wrap" aria-hidden="true">' +
+'<svg viewBox="0 0 88 88"><circle cx="44" cy="44" r="34" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6"/>' +
+'<circle cx="44" cy="44" r="34" fill="none" stroke="' + tone + '" stroke-width="6" stroke-linecap="round" stroke-dasharray="' + dash.toFixed(2) + " " + CIRC.toFixed(2) + '" transform="rotate(-90 44 44)" style="filter:drop-shadow(0 0 6px ' + tone + ')"/></svg>' +
+'<div class="ring-score" style="color:' + tone + '">' + t.score + "</div>" +
+"</div>" +
+"<div style='flex:1 1 160px;min-width:0'>" +
+'<p class="eyebrow">' + esc(t.kind || "Tese") + " · " + esc(t.ticker) + (t.own ? " · Du eier LIT" : "") + "</p>" +
+"<h2>" + esc(t.name) + " (" + esc(t.ticker) + ")</h2>" +
+'<span class="tier-pill" style="color:' + tone + ";background:" + tone + "22;border:1px solid " + tone + "99;box-shadow:0 0 16px " + tone + '55">' + esc(t.tier) + "</span>" +
+'<p class="indikator">Research-indikator, ikke kjøpsråd</p>' +
+"</div>" +
+"</div>" +
+'<div class="stats">' + stats.map(function (s) {
+return '<div class="stat"><p class="eyebrow" style="margin-bottom:6px">' + esc(s.label) + '</p><p class="val" style="color:' + s.color + '">' + esc(s.value) + "</p></div>";
+}).join("") + "</div>" +
+partsHtml(t) + coinRiskHtml(t) +
+'<p class="summary">' + esc(t.summary) + "</p>" +
+'<div class="blocks">' +
+'<div class="block low"><h3>Gode inngangspunkter (lavt)</h3><div class="block-items">' + entryItems(t.goodEntry, "low", true) + "</div></div>" +
+'<div class="block high"><h3>Dårlige inngangspunkter (høyt)</h3><div class="block-items">' + entryItems(t.badEntry, "high", true) + "</div></div>" +
+"</div>" +
+'<div class="blocks">' +
+'<div class="block low"><h3>Hvorfor kjøpe</h3><div class="block-items">' + entryItems(t.whyBuy, "low", false) + "</div></div>" +
+'<div class="block high"><h3>Hvorfor ikke kjøpe nå</h3><div class="block-items">' + entryItems(t.whyNot, "high", false) + "</div></div>" +
+"</div>" +
+'<p class="stamp">Tidspunkt: ' + esc(t.stamp || SNAPSHOT) + "</p>" +
+'<p class="src">Kilde: ' + esc(t.sourceLabel || "") + "</p>" +
+(t.unverifiedBuy ? '<p class="src">Kjøpsnivå og LAV/HØY-soner er automatiske og <span class="uv">uverifisert</span>.</p>' : "") +
+'<div class="row" style="margin-top:12px"><button type="button" class="btn ghost sm follow-btn">' + (isFollowed(t) ? "Følger i daglig feed" : (isPremiumDemo() ? "Følg i daglig feed" : "Følg (Ubegrenset / Premium)")) + "</button></div>" +
+'<p class="nfa">Dette er opplæring, ikke investeringsråd.</p>' +
+"</article>"
+);
+}
+function renderResult() {
+var box = $("result");
+var miss = $("miss");
+var soft = $("soft");
+var again = $("again");
+if (miss) { miss.classList.toggle("hidden", !state.miss || !!state.limit); if (state.miss) miss.textContent = "Fant ingenting for «" + state.miss + "» i denne testfilen. " + LITE_NOTE; }
+if (soft) soft.classList.toggle("hidden", !state.limit);
+if (again) { again.classList.toggle("hidden", !state.again); }
+if (!box) return;
+if (state.limit || !state.active) { box.innerHTML = ""; return; }
+var html = cardHtml(state.active);
+if (state.alts.length) {
+html += '<div class="alts glass" style="margin-top:12px;padding:14px"><p class="eyebrow" style="margin-bottom:8px">Andre treff</p>';
+state.alts.slice(0, 8).forEach(function (t, i) {
+html += '<button type="button" class="btn ghost sm alt-btn" data-i="' + i + '">' + esc(t.ticker) + " · " + esc(t.name) + " · " + t.score + "</button>";
+});
+html += "</div>";
+}
+box.innerHTML = html;
+var fol = box.querySelector(".follow-btn");
+if (fol) fol.addEventListener("click", function () { toggleFollow(state.active); });
+box.querySelectorAll(".alt-btn").forEach(function (b) {
+b.addEventListener("click", function () {
+var i = Number(b.getAttribute("data-i"));
+var pick = state.alts[i];
+if (!pick) return;
+var rest = [state.active].concat(state.alts.filter(function (_, j) { return j !== i; }));
+// Switching among results from the same search does not use a new free thesis,
+// unless this exact asset was never opened — then it follows normal quota.
+openOrLimit(pick, rest, true);
+});
+});
+}
+function openOrLimit(main, others, fromAlt) {
+var key = assetKey(main);
+state.miss = "";
+if (state.unlocked.indexOf(key) !== -1) {
+state.active = main; state.alts = others || []; state.again = true; state.limit = false;
+renderResult(); return;
+}
+if (state.freeUsed >= FREE_PER_MONTH) {
+state.limit = true; state.again = false;
+if (!fromAlt) { state.active = null; state.alts = []; }
+renderResult(); return;
+}
+state.freeUsed += 1;
+state.unlocked.push(key);
+saveEnt(state.freeUsed, state.unlocked);
+state.active = main; state.alts = others || []; state.again = false; state.limit = false;
+renderQuota();
+renderResult();
+}
+function doSearch(raw) {
+var k = String(raw || "").trim();
+if (!k) return;
+state.q = k;
+var book = curatedHit(k);
+var rows = marketHits(k);
+var autos = rows.map(fromMarket).filter(function (t) {
+return !book || t.ticker !== book.ticker || t.name.toLowerCase() !== book.name.toLowerCase();
+});
+if (book) { openOrLimit(enrichThesis(book, findRow(book.ticker, book.name)), autos, false); return; }
+if (autos.length) { openOrLimit(autos[0], autos.slice(1), false); return; }
+state.active = null; state.alts = []; state.miss = k; state.limit = false; state.again = false;
+renderResult();
+}
+function selectPlan(id) {
+state.plan = id;
+document.querySelectorAll(".plan").forEach(function (el) {
+var on = el.getAttribute("data-id") === id || (id.indexOf("unlimited") === 0 && el.getAttribute("data-id") === "unlimited");
+el.classList.toggle("selected", on);
+el.setAttribute("aria-checked", on ? "true" : "false");
+});
+var note = $("plan-note");
+if (note) {
+if (id === "free") note.textContent = "Ingen kort trengs. 3 nye teser hver måned.";
+else {
+var names = { thesis_single: "Enkelttese", thesis_pack_5: "5-pakke", thesis_pack_10: "10-pakke", unlimited: "Ubegrenset" };
+note.textContent = "Notert: du er interessert i " + (names[id] || id) + ". Kjøp kommer snart – du starter på Gratis, og vi sier fra i appen.";
+}
+}
+var cta = $("plan-cta");
+if (cta) cta.textContent = id === "free" ? "Start gratis →" : "Fortsett gratis →";
+}
+function finishOnboarding() {
+var p = loadProfile();
+if (!p) { showPhase("profile"); return; }
+if (state.plan && state.plan !== "free") {
+state.interest = state.plan;
+try { storeSet(LS_INTEREST, state.plan); } catch (e) {}
+}
+try { storeSet(LS_ONBOARD, "1"); } catch (e) {}
+showPhase("app");
+}
+function saveProfile() {
+var name = ($("name") && $("name").value || "").trim();
+var email = ($("email") && $("email").value || "").trim();
+var err = $("profile-err");
+if (name.length < 2) { if (err) { err.textContent = "Skriv et navn på minst 2 tegn."; err.classList.remove("hidden"); } return; }
+if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { if (err) { err.textContent = "Skriv en gyldig e-postadresse, eller la feltet stå tomt."; err.classList.remove("hidden"); } return; }
+if (err) { err.textContent = ""; err.classList.add("hidden"); }
+var p = { username: name, email: email };
+writeProfile(p);
+state.profile = p;
+var who = $("who");
+if (who) who.textContent = name;
+showPhase("plan");
+}
+function versionNewer(remote, local) {
+var rp = String(remote).split("."), lp = String(local).split(".");
+var rd = rp[0] || "", ld = lp[0] || "";
+if (rd > ld) return true;
+if (rd < ld) return false;
+return (parseInt(rp[1] || "0", 10) > parseInt(lp[1] || "0", 10));
+}
+function maybeUpdate() {
+if (!UPDATE_URL || typeof navigator === "undefined" || !navigator.onLine) return;
+fetch(UPDATE_URL, { cache: "no-store", credentials: "omit", mode: "cors" })
+.then(function (res) { return res.ok ? res.json() : null; })
+.then(function (remote) {
+if (!remote || !remote.dataVersion) return;
+if (!versionNewer(remote.dataVersion, DATA_VERSION)) return;
+var banner = $("update-banner");
+if (!banner) return;
+var note = remote.notes ? " " + remote.notes : "";
+if (remote.downloadUrl) banner.innerHTML = "Ny versjon tilgjengelig (" + esc(remote.dataVersion) + ")." + esc(note) + ' <a href="' + esc(remote.downloadUrl) + '">Hent oppdateringen</a>';
+else banner.textContent = "Ny versjon tilgjengelig (" + remote.dataVersion + ")." + note;
+banner.classList.add("visible");
+})
+.catch(function () {});
+}
+function loadMkts() {
+var el = document.getElementById("tese-mkts");
+if (!el) throw new Error("Mangler markedssnapshot");
+MKTS = JSON.parse(el.textContent);
+}
+function showError(msg) {
+var b = document.getElementById("errbox");
+if (!b) return;
+b.hidden = false;
+b.className = "on";
+b.textContent = String(msg || "Det oppsto en feil.");
+}
+function fillPrintLit() {
+var host = $("print-lit");
+if (!host || !MKTS.length) return;
+var rows = marketHits("LIT");
+if (!rows.length) return;
+host.innerHTML = cardHtml(fromMarket(rows[0]));
+}
+var SNAP_DATE_SHORT = "30.11.2026";
+var LS_FEED_TIME = "tese-dash-v22-feed-time";
+var LS_SAVED = "tese-dash-v22-saved";
+var LS_FEED_LAST = "tese-dash-v22-feed-last";
+var DEFAULT_FEED_TIME = "09:00";
+function clampScore(s) { return Math.max(0, Math.min(100, Math.round(s))); }
+function findRow(ticker, name) {
+var i, r, want = name ? String(name).toLowerCase() : "";
+for (i = 0; i < MKTS.length; i++) {
+r = MKTS[i];
+if (r[0] === ticker && (!want || String(r[1]).toLowerCase() === want)) return r;
+}
+for (i = 0; i < MKTS.length; i++) {
+if (MKTS[i][0] === ticker) return MKTS[i];
+}
+return null;
+}
+function componentScores(row) {
+var d1 = row[3], d7 = row[4], d30 = row[5], m = row[6], p = row[2];
+var parts = [];
+var bits, s;
+if (d30 == null && d7 == null && d1 == null) {
+parts.push({ name: "Momentum", score: null, reason: "mangler data" });
+} else {
+s = 50; bits = [];
+if (d30 != null) {
+if (d30 <= -40) s += 18;
+else if (d30 <= -20) s += 12;
+else if (d30 <= -8) s += 6;
+else if (d30 >= 50) s -= 18;
+else if (d30 >= 20) s -= 12;
+else if (d30 >= 8) s -= 6;
+bits.push(fmtPct(d30) + " på 30 dager");
+}
+if (d7 != null) {
+if (d7 <= -25) s += 6;
+else if (d7 <= -12) s += 4;
+else if (d7 >= 25) s -= 8;
+else if (d7 >= 12) s -= 4;
+bits.push(fmtPct(d7) + " på 7 dager");
+}
+if (d1 != null) {
+if (Math.abs(d1) > 15) s -= 4;
+bits.push(fmtPct(d1) + " siste 24 timer");
+}
+parts.push({ name: "Momentum", score: clampScore(s), reason: "Prisen er " + bits.join(", ") + " i snapshotet." });
+}
+if (m == null) {
+parts.push({ name: "Likviditet", score: null, reason: "mangler data" });
+} else {
+if (m >= 50000) s = 92;
+else if (m >= 10000) s = 84;
+else if (m >= 2000) s = 76;
+else if (m >= 500) s = 68;
+else if (m >= 100) s = 58;
+else if (m >= 20) s = 45;
+else if (m >= 5) s = 32;
+else if (m >= 1) s = 22;
+else s = 12;
+parts.push({ name: "Likviditet", score: s, reason: "Markedsverdi " + fmtCap(m) + " i snapshotet." });
+}
+if (d1 == null && d7 == null) {
+parts.push({ name: "Stabilitet", score: null, reason: "mangler data" });
+} else {
+var move = d1 != null ? Math.abs(d1) : Math.abs(d7);
+if (move >= 20) s = 18;
+else if (move >= 12) s = 32;
+else if (move >= 6) s = 48;
+else if (move >= 3) s = 64;
+else s = 80;
+bits = [];
+if (d1 != null) bits.push(fmtPct(d1) + " siste 24 timer");
+else bits.push(fmtPct(d7) + " siste 7 dager");
+parts.push({ name: "Stabilitet", score: s, reason: "Svingning " + bits[0] + " i snapshotet." });
+}
+if (p == null) {
+parts.push({ name: "Avstand til kjøp", score: null, reason: "mangler data" });
+} else {
+var hasD30 = d30 != null;
+var buyMul = hasD30 && d30 <= -25 ? 0.75 : 0.55;
+var buy = p * buyMul;
+var ratio = buy > 0 ? p / buy : 2;
+if (ratio <= 1) s = 90;
+else if (ratio <= 1.15) s = 75;
+else if (ratio <= 1.4) s = 55;
+else if (ratio <= 1.8) s = 35;
+else s = 18;
+var why = "Pris " + fmtUsd(p) + " mot automatisk kjøpsnivå " + fmtUsd(buy) + ".";
+if (!hasD30) why += " 30-dagersdata mangler, så nivået er uverifisert.";
+parts.push({ name: "Avstand til kjøp", score: clampScore(s), reason: why, unverified: true });
+}
+return parts;
+}
+function coinRiskNumber(row) {
+var d1 = row[3], m = row[6], k = row[7];
+if (d1 == null && m == null) return { score: null, reason: "mangler data" };
+var s = 40, bits = [];
+if (m != null) {
+if (m < 20) s += 30;
+else if (m < 50) s += 20;
+else if (m < 100) s += 10;
+else if (m >= 10000) s -= 15;
+else if (m >= 2000) s -= 8;
+bits.push("markedsverdi " + fmtCap(m));
+}
+if (d1 != null) {
+if (Math.abs(d1) > 12) s += 15;
+else if (Math.abs(d1) > 6) s += 8;
+bits.push("dagsendring " + fmtPct(d1));
+}
+if (k === 0 && (m == null || m < 20)) bits.push("liten krypto");
+return { score: clampScore(s), reason: "Beregnet fra " + bits.join(" og ") + " i snapshotet. Dette er myntens egen risiko, ikke markedets risk on/off." };
+}
+function enrichThesis(t, row) {
+if (!row && t.ticker) row = findRow(t.ticker, t.name);
+var empty = [
+{ name: "Momentum", score: null, reason: "mangler data" },
+{ name: "Likviditet", score: null, reason: "mangler data" },
+{ name: "Stabilitet", score: null, reason: "mangler data" },
+{ name: "Avstand til kjøp", score: null, reason: "mangler data" }
+];
+t.parts = row ? componentScores(row) : empty;
+t.coinRisk = row ? coinRiskNumber(row) : { score: null, reason: "mangler data" };
+t.stamp = SNAPSHOT + ", Europe/Oslo";
+var srcKind = t.kind === "Aksje" ? "Nasdaq-snapshot " : "CoinGecko-snapshot ";
+t.sourceLabel = (t.auto ? srcKind : ("Thesis Book og " + srcKind)) + SNAP_DATE_SHORT;
+t.unverifiedBuy = !!t.auto;
+return t;
+}
+function partsHtml(t) {
+var html = '<div class="parts" aria-label="Score i fire deler">';
+(t.parts || []).forEach(function (p) {
+var miss = p.score == null;
+html += '<div class="part' + (miss ? " miss" : "") + '"><p class="pname">' + esc(p.name) + "</p>";
+html += '<p class="pscore" style="color:' + (miss ? "inherit" : scoreColor(p.score)) + '">' + (miss ? "mangler data" : (p.score + "/100")) + "</p>";
+html += '<p class="preason">' + esc(p.reason) + (p.unverified && !miss ? ' <span class="uv">uverifisert</span>' : "") + "</p></div>";
+});
+return html + "</div>";
+}
+function coinRiskHtml(t) {
+var cr = t.coinRisk || { score: null, reason: "mangler data" };
+var miss = cr.score == null;
+var label = t.kind === "Aksje" ? "Aksje-risiko" : "Mynt-risiko";
+return '<div class="coin-risk"><p class="eyebrow">' + label + " (egen, ikke markedets risk on/off)</p>" +
+'<div class="cr-num">' + (miss ? "mangler data" : (cr.score + "/100")) + "</div>" +
+"<p>" + esc(cr.reason) + "</p></div>";
+}
+function isPremiumDemo() {
+var p = state.plan || state.interest || "";
+var stored = "";
+try { stored = storeGet(LS_INTEREST) || ""; } catch (e) { stored = ""; }
+return p === "unlimited" || stored === "unlimited";
+}
+function loadFeedTime() {
+var t = storeGet(LS_FEED_TIME) || DEFAULT_FEED_TIME;
+return /^\d{2}:\d{2}$/.test(t) ? t : DEFAULT_FEED_TIME;
+}
+function saveFeedTime(t) {
+if (!/^\d{2}:\d{2}$/.test(t)) return;
+storeSet(LS_FEED_TIME, t);
+state.feedTime = t;
+renderFeed();
+}
+function loadSaved() {
+try {
+var a = JSON.parse(storeGet(LS_SAVED) || "[]");
+return Array.isArray(a) ? a : [];
+} catch (e) { return []; }
+}
+function writeSaved(arr) { storeSet(LS_SAVED, JSON.stringify(arr)); }
+function osloNowParts() {
+try {
+var fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Oslo", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+var o = {};
+fmt.formatToParts(new Date()).forEach(function (x) { if (x.type !== "literal") o[x.type] = x.value; });
+return { ymd: o.year + "-" + o.month + "-" + o.day, hm: o.hour + ":" + o.minute };
+} catch (e) {
+var d = new Date();
+var mm = String(d.getMonth() + 1).padStart(2, "0");
+var dd = String(d.getDate()).padStart(2, "0");
+var hh = String(d.getHours()).padStart(2, "0");
+var mi = String(d.getMinutes()).padStart(2, "0");
+return { ymd: d.getFullYear() + "-" + mm + "-" + dd, hm: hh + ":" + mi };
+}
+}
+function nextDeliveryText(timeStr) {
+var now = osloNowParts();
+if (now.hm >= timeStr) return "Neste levering: i morgen kl. " + timeStr;
+return "Neste levering: i dag kl. " + timeStr;
+}
+function feedDeliveredToday(timeStr) {
+var now = osloNowParts();
+var last = storeGet(LS_FEED_LAST) || "";
+if (now.hm >= timeStr && last !== now.ymd) {
+storeSet(LS_FEED_LAST, now.ymd);
+return true;
+}
+return last === now.ymd && now.hm >= timeStr;
+}
+function previewUniverse() {
+var coins = [];
+var i, lit = null;
+for (i = 0; i < MKTS.length; i++) {
+if (MKTS[i][7] === 0) {
+coins.push(MKTS[i]);
+if (MKTS[i][0] === "LIT" && MKTS[i][1] === "Lighter") lit = MKTS[i];
+}
+}
+coins.sort(function (a, b) { return (b[6] || 0) - (a[6] || 0); });
+var top = coins.slice(0, 10);
+if (lit && !top.some(function (r) { return r[0] === "LIT" && r[1] === "Lighter"; })) top.push(lit);
+return top;
+}
+function renderPreview() {
+var host = $("preview-list");
+if (!host || !MKTS.length) return;
+var rows = previewUniverse();
+var html = "";
+rows.forEach(function (row, i) {
+var t = enrichThesis(fromMarket(row), row);
+html += '<button type="button" class="preview-row" data-i="' + i + '"><span class="ptick">' + esc(t.ticker) + '</span> <span class="muted">' + esc(t.name) + '</span><span class="ps" style="color:' + scoreColor(t.score) + '">' + t.score + ' · ' + esc(t.tier) + '</span></button>';
+html += '<div class="preview-detail hidden" id="prev-d-' + i + '"></div>';
+});
+host.innerHTML = html;
+host.querySelectorAll(".preview-row").forEach(function (btn) {
+btn.addEventListener("click", function () {
+var i = Number(btn.getAttribute("data-i"));
+var box = $("prev-d-" + i);
+if (!box) return;
+var open = !box.classList.contains("hidden");
+host.querySelectorAll(".preview-detail").forEach(function (d) { d.classList.add("hidden"); d.innerHTML = ""; });
+if (open) return;
+var row = previewUniverse()[i];
+var t = enrichThesis(fromMarket(row), row);
+box.classList.remove("hidden");
+box.innerHTML = '<p class="muted" style="margin:0 0 8px">Gratis forhåndsvisning – ingen tese brukt.</p>' +
+'<p><strong>' + esc(t.name) + " (" + esc(t.ticker) + ")</strong> · " + t.score + "/100 " + esc(t.tier) + "</p>" +
+'<p class="indikator">Research-indikator, ikke kjøpsråd</p>' +
+partsHtml(t) + coinRiskHtml(t) +
+'<p class="stamp">Tidspunkt: ' + esc(t.stamp) + "</p>" +
+'<p class="src">Kilde: ' + esc(t.sourceLabel) + "</p>" +
+'<button type="button" class="btn sm" style="margin-top:10px" data-open-full="' + i + '">Åpne full tese</button>';
+var full = box.querySelector("[data-open-full]");
+if (full) full.addEventListener("click", function (e) {
+e.stopPropagation();
+openOrLimit(t, [], false);
+var el = $("result");
+if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+});
+});
+}
+function renderFeed() {
+var timeStr = loadFeedTime();
+state.feedTime = timeStr;
+var next = $("feed-next");
+if (next) next.textContent = nextDeliveryText(timeStr);
+var input = $("feed-time");
+if (input && input.value !== timeStr) input.value = timeStr;
+document.querySelectorAll("[data-time]").forEach(function (b) {
+b.classList.toggle("time-on", b.getAttribute("data-time") === timeStr);
+});
+var delivered = true; /* DEMO: vis snapshotets varsler med en gang */
+var locked = $("feed-locked");
+var list = $("feed-list");
+var premium = isPremiumDemo();
+if (locked) locked.classList.toggle("hidden", premium);
+if (!list) return;
+if (!premium) { list.innerHTML = ""; return; }
+var saved = loadSaved();
+if (!saved.length) {
+list.innerHTML = '<p class="muted">Du følger ingen teser ennå. Åpne en full tese og velg «Følg i daglig feed».</p>';
+return;
+}
+var html = "";
+if (delivered) html += '<p class="note">Dagens teser er klare (fra snapshotet, ikke live-priser).</p>';
+else html += '<p class="muted">Feeden vises etter kl. ' + timeStr + " (Europe/Oslo) når du åpner filen igjen.</p>";
+saved.forEach(function (s) {
+var row = findRow(s.ticker, s.name);
+var label = esc(s.ticker) + " · " + esc(s.name);
+if (row) {
+var t = enrichThesis(fromMarket(row), row);
+label += " · " + t.score + " " + esc(t.tier);
+}
+html += '<div class="feed-item"><span>' + label + "</span>";
+if (delivered && row) html += '<button type="button" class="btn ghost sm" data-feed-open="' + esc(s.ticker) + '" data-name="' + esc(s.name) + '">Vis tese</button>';
+html += "</div>";
+});
+list.innerHTML = html;
+list.querySelectorAll("[data-feed-open]").forEach(function (b) {
+b.addEventListener("click", function () {
+var row = findRow(b.getAttribute("data-feed-open"), b.getAttribute("data-name"));
+if (!row) return;
+openOrLimit(enrichThesis(fromMarket(row), row), [], false);
+});
+});
+}
+function toggleFollow(t) {
+if (!isPremiumDemo()) { showPhase("plan"); return; }
+var arr = loadSaved();
+var key = t.ticker + "|" + t.name;
+var i, found = -1;
+for (i = 0; i < arr.length; i++) {
+if (arr[i].ticker + "|" + arr[i].name === key) { found = i; break; }
+}
+if (found >= 0) arr.splice(found, 1);
+else arr.push({ ticker: t.ticker, name: t.name });
+writeSaved(arr);
+renderFeed();
+renderResult();
+}
+function isFollowed(t) {
+var arr = loadSaved(), i;
+for (i = 0; i < arr.length; i++) {
+if (arr[i].ticker === t.ticker && arr[i].name === t.name) return true;
+}
+return false;
+}
+function bindV22() {
+document.querySelectorAll("[data-time]").forEach(function (b) {
+b.addEventListener("click", function () { saveFeedTime(b.getAttribute("data-time")); });
+});
+var tin = $("feed-time");
+if (tin) tin.addEventListener("change", function () { saveFeedTime(tin.value); });
+var go = $("feed-go-plan");
+if (go) go.addEventListener("click", function () { showPhase("plan"); });
+}
+function bind() {
+$("to-profile") && $("to-profile").addEventListener("click", function () { showPhase("profile"); });
+$("to-plan") && $("to-plan").addEventListener("click", saveProfile);
+$("name") && $("name").addEventListener("keydown", function (e) { if (e.key === "Enter") saveProfile(); });
+$("email") && $("email").addEventListener("keydown", function (e) { if (e.key === "Enter") saveProfile(); });
+$("plan-cta") && $("plan-cta").addEventListener("click", finishOnboarding);
+document.querySelectorAll(".plan").forEach(function (el) {
+el.addEventListener("click", function () { selectPlan(el.getAttribute("data-id")); });
+el.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectPlan(el.getAttribute("data-id")); } });
+});
+$("yr-m") && $("yr-m").addEventListener("click", function (e) {
+e.stopPropagation(); state.yearly = false; $("yr-m").classList.add("on"); $("yr-y").classList.remove("on");
+$("unl-price").innerHTML = "$9.99<small>/mnd</small>"; $("unl-sub").textContent = "eller $79.99/år (spar 33 %)";
+if (state.plan.indexOf("unlimited") === 0) state.plan = "unlimited";
+});
+$("yr-y") && $("yr-y").addEventListener("click", function (e) {
+e.stopPropagation(); state.yearly = true; $("yr-y").classList.add("on"); $("yr-m").classList.remove("on");
+$("unl-price").innerHTML = "$79.99<small>/år</small>"; $("unl-sub").textContent = "≈ $6.67/mnd, faktureres årlig";
+if (state.plan.indexOf("unlimited") === 0) state.plan = "unlimited";
+});
+$("search-btn") && $("search-btn").addEventListener("click", function () { doSearch($("q").value); });
+$("q") && $("q").addEventListener("keydown", function (e) {
+if (e.key === "Enter") { e.preventDefault(); doSearch($("q").value); }
+});
+$("later") && $("later").addEventListener("click", function () { state.limit = false; $("soft").classList.add("hidden"); });
+$("unlock") && $("unlock").addEventListener("click", function () {
+state.limit = false; $("soft").classList.add("hidden");
+// Jump to pricing as a reference page, then back is via mini nav
+showPhase("plan");
+});
+document.querySelectorAll("[data-goto]").forEach(function (b) {
+b.addEventListener("click", function () { showPhase(b.getAttribute("data-goto")); });
+});
+}
+function start() {
+document.querySelectorAll("#as-of, #foot-snap").forEach(function (el) { el.textContent = "Snapshot " + SNAPSHOT; });
+$("foot-version") && ($("foot-version").textContent = APP_VERSION + " · " + DATA_VERSION);
+bind();
+bindV22();
+    bindV24();
+state.profile = loadProfile();
+state.freeUsed = loadFreeUsed();
+state.unlocked = loadUnlocked();
+try { state.interest = storeGet(LS_INTEREST); } catch (e) {}
+if (state.profile && $("who")) $("who").textContent = state.profile.username;
+if (state.profile && $("name")) $("name").value = state.profile.username;
+if (state.profile && state.profile.email && $("email")) $("email").value = state.profile.email;
+maybeUpdate();
+var printMode = /(?:\?|&)print=1(?:&|$)/.test(location.search) || window.matchMedia("print").matches;
+if (printMode) {
+document.body.classList.add("print-pack");
+showPhase("app");
+$("info-view").classList.remove("hidden");
+$("profile-view").classList.remove("hidden");
+$("plan-view").classList.remove("hidden");
+$("app-view").classList.remove("hidden");
+$("steps").classList.add("hidden");
+$("splash-view") && $("splash-view").classList.add("hidden");
+} else if (isOnboarded()) showPhase("app");
+else showPhase("info");
+try {
+loadMkts();
+state.ready = true;
+window.__TESE_READY = true;
+var cc = 0, sc = 0, i;
+for (i = 0; i < MKTS.length; i++) { if (MKTS[i][7] === 1) sc++; else cc++; }
+window.__TESE_COUNTS = { crypto: cc, stock: sc, all: MKTS.length };
+renderPreview();
+renderFeed();
+
+if (printMode) fillPrintLit();
+} catch (e) {
+state.loadErr = String(e && e.message || e);
+showError("Klarte ikke å lese markedssnapshotet i denne nettleseren.");
+}
+}
+
+  var LS_STRAT = "tese-dash-v24-strat-on";
+  var LS_LOG = "tese-dash-v24-log";
+  var START_PAPER = 10000;
+  var SNAP_DAY = "2026-11-30";
+
+  var DEMO_FLAG = false, DEMO_BUSY = false;
+  function stratOn() { return DEMO_FLAG; }
+  function paintStrat(on) {
+    ["strat-sw", "demo-sw"].forEach(function (id) {
+      var sw = $(id);
+      if (sw) { sw.classList.toggle("on", on); sw.setAttribute("aria-checked", on ? "true" : "false"); }
+    });
+    var f = $("ds-flag"); if (f) f.textContent = on ? "PÅ" : "AV";
+    var nav = $("strategi-nav"); if (nav) nav.classList.toggle("show", on);
+  }
+  function demoMsg(t) { var m = $("demo-sw-msg"); if (m) m.textContent = t; }
+  var LS_DEMO = "tese-demo-strat-on";
+  function setStratOn(on) {
+    try { storeSet(LS_DEMO, on ? "1" : "0"); } catch (e) {}
+    applyStrat(!!on);
+    demoMsg(on ? "Strategi-pakken er PÅ for deg. Fanene vises under." : "Strategi-pakken er AV.");
+  }
+  function demoLoadStatus() {
+    var on = false;
+    try { on = storeGet(LS_DEMO) === "1"; } catch (e) { on = false; }
+    DEMO_FLAG = on;
+    paintStrat(on);
+    if (on) renderStrategi();
+  }
+  function applyStrat(on) {
+    DEMO_FLAG = on;
+    paintStrat(on);
+    if (on) {
+      renderStrategi();
+      showPhase("strategi");
+    } else if (state.phase === "strategi") showPhase("app");
+  }
+
+  function alertUniverse() {
+    var coins = [], bookTick = {}, i, lit = null;
+    if (typeof BOOK !== "undefined") {
+      for (i = 0; i < BOOK.length; i++) bookTick[BOOK[i].ticker] = true;
+    }
+    for (i = 0; i < MKTS.length; i++) {
+      if (MKTS[i][7] === 0) {
+        coins.push(MKTS[i]);
+        if (MKTS[i][0] === "LIT" && MKTS[i][1] === "Lighter") lit = MKTS[i];
+      }
+    }
+    coins.sort(function (a, b) { return (b[6] || 0) - (a[6] || 0); });
+    var top = coins.slice(0, 15);
+    var seen = {};
+    function add(row, arr) {
+      if (!row) return;
+      var k = row[0] + "|" + row[1];
+      if (seen[k]) return;
+      seen[k] = true;
+      arr.push(row);
+    }
+    var out = [];
+    top.forEach(function (r) { add(r, out); });
+    add(lit, out);
+    for (i = 0; i < coins.length; i++) {
+      if (bookTick[coins[i][0]]) add(coins[i], out);
+    }
+    return out;
+  }
+
+  function zoneFlags(row) {
+    var d1 = row[3], d7 = row[4], d30 = row[5];
+    var lav = (d30 != null && d30 <= -20) || (d7 != null && d7 <= -12);
+    var hoy = (d7 != null && d7 >= 12) || (d1 != null && d1 >= 8) || (d30 != null && d30 >= 20);
+    return { lav: !!lav, hoy: !!hoy };
+  }
+
+  function buildTodaysAlerts() {
+    var rows = alertUniverse(), out = [], i;
+    for (i = 0; i < rows.length; i++) {
+      var row = rows[i];
+      var t = enrichThesis(fromMarket(row), row);
+      var z = zoneFlags(row);
+      var bits = [];
+      if (row[5] != null) bits.push(fmtPct(row[5]) + " på 30 dager");
+      if (row[4] != null) bits.push(fmtPct(row[4]) + " på 7 dager");
+      if (row[3] != null) bits.push(fmtPct(row[3]) + " siste 24 timer");
+      var move = bits.length ? bits.join(", ") : "mangler avkastdata";
+      if (z.lav) {
+        out.push({
+          id: "LAV|" + t.ticker + "|" + t.name + "|" + SNAP_DAY,
+          type: "LAV",
+          ticker: t.ticker,
+          name: t.name,
+          score: t.score,
+          tier: t.tier,
+          price: row[2],
+          priceLabel: t.price,
+          parts: t.parts,
+          source: t.sourceLabel,
+          stamp: t.stamp,
+          reason: "LAV-sonen er mer relevant i dagens snapshot fordi prisen er " + move + ". Alle får samme varsel. Ingen posisjonsstørrelse og ingen «kjøp nå»."
+        });
+      }
+      if (z.hoy) {
+        out.push({
+          id: "HOY|" + t.ticker + "|" + t.name + "|" + SNAP_DAY,
+          type: "HØY",
+          ticker: t.ticker,
+          name: t.name,
+          score: t.score,
+          tier: t.tier,
+          price: row[2],
+          priceLabel: t.price,
+          parts: t.parts,
+          source: t.sourceLabel,
+          stamp: t.stamp,
+          reason: "HØY-sonen er mer relevant i dagens snapshot fordi prisen er " + move + ". Alle får samme varsel. Ingen posisjonsstørrelse og ingen «kjøp nå»."
+        });
+      }
+    }
+    var featured = { BTC: 1, ETH: 1, LIT: 1, NEAR: 1, AERO: 1, DODO: 1 };
+    for (i = 0; i < rows.length; i++) {
+      var row2 = rows[i];
+      if (!featured[row2[0]] && i > 2) continue;
+      var t2 = enrichThesis(fromMarket(row2), row2);
+      out.push({
+        id: "NIVA|" + t2.ticker + "|" + t2.name + "|" + SNAP_DAY,
+        type: "NIVÅ",
+        ticker: t2.ticker,
+        name: t2.name,
+        score: t2.score,
+        tier: t2.tier,
+        price: row2[2],
+        priceLabel: t2.price,
+        parts: t2.parts,
+        source: t2.sourceLabel,
+        stamp: t2.stamp,
+        reason: "Nivå i dagens snapshot: " + t2.tier + " (" + t2.score + "/100). Dette er en generell research-indikator for alle, ikke et personlig råd."
+      });
+    }
+    return out;
+  }
+
+  function loadLog() {
+    try {
+      var a = JSON.parse(storeGet(LS_LOG) || "[]");
+      return Array.isArray(a) ? a : [];
+    } catch (e) { return []; }
+  }
+  function seedLog() {
+    var existing = loadLog();
+    var seeded = existing.some(function (x) { return x.seedDay === SNAP_DAY; });
+    if (seeded) return existing;
+    var alerts = buildTodaysAlerts();
+    var rows = alerts.map(function (a) {
+      return {
+        seedDay: SNAP_DAY,
+        id: a.id,
+        type: a.type,
+        ticker: a.ticker,
+        name: a.name,
+        date: "30.11.2026",
+        priceThen: a.price,
+        priceNow: a.price,
+        result: "åpen",
+        reason: a.reason,
+        source: a.source,
+        stamp: a.stamp
+      };
+    });
+    storeSet(LS_LOG, JSON.stringify(rows));
+    return rows;
+  }
+
+  function knownPoints(row) {
+    var p = row[2], d1 = row[3], d7 = row[4], d30 = row[5], pts = [];
+    if (p == null) return pts;
+    if (d30 != null) pts.push({ t: -30, p: p / (1 + d30 / 100), label: "30d" });
+    if (d7 != null) pts.push({ t: -7, p: p / (1 + d7 / 100), label: "7d" });
+    if (d1 != null) pts.push({ t: -1, p: p / (1 + d1 / 100), label: "24t" });
+    pts.push({ t: 0, p: p, label: "nå" });
+    return pts;
+  }
+
+  function sparkSvg(row) {
+    var pts = knownPoints(row);
+    if (pts.length < 2) {
+      return '<p class="chart-caption">Historikk mangler for denne tickeren i snapshotet. Det finnes ikke nok felt til å tegne en linje.</p>';
+    }
+    var p = row[2];
+    var lavLo = p * 0.70, lavHi = p * 0.85, hoy = p * 1.25;
+    var vals = pts.map(function (x) { return x.p; }).concat([lavLo, lavHi]);
+    var min = Math.min.apply(null, vals) * 0.96;
+    var max = Math.max.apply(null, vals) * 1.04;
+    if (max <= min) max = min + 1;
+    var W = 320, H = 140, pl = 28, pr = 8, pt = 16, pb = 22;
+    var iw = W - pl - pr, ih = H - pt - pb;
+    function xOf(t) { return pl + ((t + 30) / 30) * iw; }
+    function yOf(v) { return pt + (1 - (v - min) / (max - min)) * ih; }
+    var path = pts.map(function (ptt, i) { return (i ? "L" : "M") + xOf(ptt.t).toFixed(1) + "," + yOf(ptt.p).toFixed(1); }).join(" ");
+    var avg = pts.reduce(function (s, ptt) { return s + ptt.p; }, 0) / pts.length;
+    var yLav1 = yOf(lavHi), yLav2 = yOf(lavLo);
+    var labels = pts.map(function (ptt) {
+      return '<text x="' + xOf(ptt.t).toFixed(1) + '" y="' + (H - 6) + '" fill="#6b7399" font-size="8" text-anchor="middle">' + ptt.label + "</text>";
+    }).join("");
+    return '<svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="none" role="img" aria-label="Illustrativ graf fra snapshotfelt">' +
+      '<rect x="' + pl + '" y="' + Math.min(yLav1, yLav2).toFixed(1) + '" width="' + iw + '" height="' + Math.abs(yLav2 - yLav1).toFixed(1) + '" fill="#00ffaa14"/>' +
+      '<text x="' + (pl + 4) + '" y="' + (Math.min(yLav1, yLav2) + 10).toFixed(1) + '" fill="#00ffaa" font-size="8">LAV-SONE</text>' +
+      '<rect x="' + pl + '" y="' + pt + '" width="' + iw + '" height="16" fill="#ff3d6e14"/>' +
+      '<text x="' + (pl + 4) + '" y="' + (pt + 11) + '" fill="#ff6f91" font-size="8">HØY-SONE</text>' +
+      '<path d="' + path + '" fill="none" stroke="#00ffaa" stroke-width="2"/>' +
+      '<path d="M' + pl + "," + yOf(avg).toFixed(1) + " L" + (pl + iw) + "," + yOf(avg).toFixed(1) + '" fill="none" stroke="#c84bff" stroke-width="1.5" stroke-dasharray="5 5"/>' +
+      labels + "</svg>" +
+      '<p class="chart-caption">Illustrativ linje fra tilgjengelige felt (30d, 7d, 24t og pris nå). Dette er ikke daglig historikk, og punktene er beregnet bakover fra dagens pris og prosentendringer. Stiplet linje er snittet av de kjente punktene, ikke en ekte glidende snittserie. Sonene er tesesonene fra dagens pris.</p>';
+  }
+
+  function partsMini(parts) {
+    if (!parts || !parts.length) return "";
+    return '<div class="parts" style="margin:8px 0 0">' + parts.map(function (p) {
+      var miss = p.score == null;
+      return '<div class="part' + (miss ? " miss" : "") + '"><p class="pname">' + esc(p.name) + "</p><p class=\"pscore\">" + (miss ? "mangler data" : (p.score + "/100")) + "</p><p class=\"preason\">" + esc(p.reason) + "</p></div>";
+    }).join("") + "</div>";
+  }
+
+  function renderVarsler() {
+    var host = $("stab-varsler");
+    if (!host) return;
+    var timeStr = loadFeedTime();
+    var delivered = feedDeliveredToday(timeStr);
+    var html = '<p class="muted" id="varsel-next">' + esc(nextDeliveryText(timeStr)) + "</p>";
+    html += '<p class="muted">Varslene er generelle og like for alle. De er informasjon, ikke personlig råd. Ingen «kjøp nå» og ingen størrelse.</p>';
+    if (!delivered) {
+      html += '<p class="note">Dagens varsler vises etter kl. ' + esc(timeStr) + " (Europe/Oslo), samme leveringstid som i den lagrede feeden. Åpne fila igjen etter det klokkeslettet, eller velg et tidligere tidspunkt i innstillingen over.</p>";
+      host.innerHTML = html;
+      return;
+    }
+    var alerts = buildTodaysAlerts();
+    if (!alerts.length) html += '<p class="muted">Ingen LAV- eller HØY-varsler i dagens snapshot for utvalget.</p>';
+    alerts.forEach(function (a) {
+      var col = a.type === "HØY" ? "#ff6f91" : a.type === "LAV" ? "#00ffaa" : "#00b3ff";
+      html += '<article class="alert-card" style="--c:' + col + '"><p class="kicker">// ' + esc(a.type) + " · " + esc(a.ticker) + "</p>";
+      html += "<h3>" + esc(a.name) + " (" + esc(a.ticker) + ")</h3>";
+      html += '<p>' + a.score + "/100 " + esc(a.tier) + " · " + esc(a.priceLabel) + "</p>";
+      html += '<p class="indikator">Research-indikator, ikke kjøpsråd</p>';
+      html += "<p>" + esc(a.reason) + "</p>";
+      html += partsMini(a.parts);
+      html += '<p class="stamp">Tidspunkt: ' + esc(a.stamp) + "</p>";
+      html += '<p class="src">Kilde: ' + esc(a.source) + "</p></article>";
+    });
+    host.innerHTML = html;
+  }
+
+  function renderGrafer() {
+    var host = $("stab-grafer");
+    if (!host) return;
+    var rows = alertUniverse();
+    var pick = ($("chart-coin") && $("chart-coin").value) || (rows[0] ? rows[0][0] + "|" + rows[0][1] : "");
+    var html = '<p class="muted">Les chartet som en whale, men bare med data som faktisk finnes i snapshotet. Ingen fabricated candles.</p>';
+    html += '<label class="field"><span>Velg mynt</span><select class="input" id="chart-coin">';
+    rows.forEach(function (r) {
+      var v = r[0] + "|" + r[1];
+      html += '<option value="' + esc(v) + '"' + (v === pick ? " selected" : "") + ">" + esc(r[0]) + " · " + esc(r[1]) + "</option>";
+    });
+    html += "</select></label>";
+    var row = null, i;
+    for (i = 0; i < rows.length; i++) {
+      if (rows[i][0] + "|" + rows[i][1] === pick) { row = rows[i]; break; }
+    }
+    if (!row && rows[0]) row = rows[0];
+    if (row) {
+      var t = enrichThesis(fromMarket(row), row);
+      html += '<div class="chart-wrap"><p><strong>' + esc(t.name) + " (" + esc(t.ticker) + ")</strong> · " + t.price + " · " + t.score + " " + esc(t.tier) + "</p>";
+      html += sparkSvg(row) + "</div>";
+    }
+    host.innerHTML = html;
+    var sel = $("chart-coin");
+    if (sel) sel.addEventListener("change", renderGrafer);
+  }
+
+  function renderLogg() {
+    var host = $("stab-logg");
+    if (!host) return;
+    var rows = seedLog();
+    var html = '<p class="muted">On-record, ingen cope. Loggen starter 30.11.2026 (snapshotdato) med varsler fra snapshotet. Treff og bom vises når et senere snapshot kan sammenlignes med prisen da. Ingenting slettes i denne fila (lagret på enheten, med minne-reserve hvis lagring er blokkert).</p>';
+    var open = [], hit = [], miss = [];
+    rows.forEach(function (r) {
+      if (r.result === "treff") hit.push(r);
+      else if (r.result === "bom") miss.push(r);
+      else open.push(r);
+    });
+    function block(title, arr, empty) {
+      var h = "<h3>" + title + "</h3>";
+      if (!arr.length) return h + '<p class="muted">' + empty + "</p>";
+      arr.forEach(function (r) {
+        var now = r.priceNow, then = r.priceThen;
+        var row = findRow(r.ticker, r.name);
+        if (row && row[2] != null) now = row[2];
+        h += '<div class="log-row" style="--c:#c84bff"><p class="kicker">// ' + esc(r.type) + " · " + esc(r.date) + "</p>";
+        h += "<p><strong>" + esc(r.ticker) + "</strong> " + esc(r.name) + "</p>";
+        h += "<p>Pris da: " + (then != null ? fmtUsd(then) : "mangler data") + " · Pris nå: " + (now != null ? fmtUsd(now) : "mangler data") + " · Status: " + esc(r.result) + "</p></div>";
+      });
+      return h;
+    }
+    html += block("Åpne (starter i dag)", open, "Ingen åpne varsler.");
+    html += block("Treff", hit, "Ingen treff ennå. De vises når neste snapshot kan vurderes mot prisen da.");
+    html += block("Bom", miss, "Ingen bom ennå. De vises når neste snapshot kan vurderes mot prisen da.");
+    host.innerHTML = html;
+  }
+
+  function paperPlan() {
+    var alerts = buildTodaysAlerts();
+    var lav = [];
+    var seen = {};
+    alerts.forEach(function (a) {
+      if (a.type !== "LAV") return;
+      var k = a.ticker + "|" + a.name;
+      if (seen[k]) return;
+      seen[k] = true;
+      lav.push(a);
+    });
+    var cashPct = 0.4, riskPct = 0.6;
+    var per = lav.length ? riskPct / lav.length : 0;
+    if (!lav.length) cashPct = 1;
+    var btcRow = findRow("BTC", "Bitcoin");
+    var btcPx = btcRow && btcRow[2] != null ? btcRow[2] : null;
+    var pos = lav.map(function (a) {
+      var alloc = START_PAPER * per;
+      return { ticker: a.ticker, name: a.name, alloc: alloc, px: a.price, units: a.price ? alloc / a.price : 0 };
+    });
+    return {
+      cash: START_PAPER * cashPct,
+      positions: pos,
+      btcPx: btcPx,
+      btcUnits: btcPx ? START_PAPER / btcPx : null
+    };
+  }
+
+  function renderPaper() {
+    var host = $("stab-paper");
+    if (!host) return;
+    var plan = paperPlan();
+    var html = '<p><span class="sim-badge">SIMULERT</span></p>';
+    html += '<p class="muted">Degen-modus uten risiko: en papirportefølje uten ekte penger, startet 30.11.2026 (snapshotdato) med 10 000 USD. Den følger LAV-varsler etter faste regler og sammenlignes med å hodle Bitcoin. Resultat mot BTC vises når neste snapshot finnes. I dag er begge sidene verdt startbeløpet.</p>';
+    html += '<p class="note">Regel, synlig og fast: 40 % forblir kontanter. 60 % fordeles likt på mynter med LAV-varsel i dagens snapshot. HØY-varsler utløser ikke kjøp. Ingen rebalansering er kjørt ennå.</p>';
+    html += '<div class="paper-box"><h3>Papirportefølje</h3><p>Startverdi: ' + fmtUsd(START_PAPER) + " · Verdi nå: " + fmtUsd(START_PAPER) + " · Endring: 0 %</p>";
+    html += "<p>Kontanter: " + fmtUsd(plan.cash) + "</p>";
+    if (!plan.positions.length) html += '<p class="muted">Ingen LAV-varsler i utvalget, så alt står i kontanter i dag.</p>';
+    plan.positions.forEach(function (p) {
+      html += "<p>" + esc(p.ticker) + " · " + (p.units ? p.units.toLocaleString("nb-NO", { maximumFractionDigits: 4 }) : "—") + " enh. · " + fmtUsd(p.alloc) + " til " + (p.px != null ? fmtUsd(p.px) : "mangler data") + "</p>";
+    });
+    html += "</div>";
+    html += '<div class="paper-box"><h3>Hodl BTC (referanse)</h3>';
+    if (plan.btcUnits != null) html += "<p>" + plan.btcUnits.toLocaleString("nb-NO", { maximumFractionDigits: 6 }) + " BTC til " + fmtUsd(plan.btcPx) + " · Verdi nå: " + fmtUsd(START_PAPER) + " · Endring: 0 %</p>";
+    else html += '<p class="muted">BTC-pris mangler i snapshotet.</p>';
+    html += "</div>";
+    html += '<p class="legal-note"><b>NFA //</b> Tese-appen handler aldri ekte penger for deg. Dette er en simulering som starter i dag, ikke en merittliste og ikke et moon-løfte.</p>';
+    host.innerHTML = html;
+  }
+
+  function showStratTab(id) {
+    state.stratTab = id;
+    ["varsler", "grafer", "logg", "paper"].forEach(function (t) {
+      var el = $("stab-" + t);
+      if (el) el.classList.toggle("hidden", t !== id);
+    });
+    document.querySelectorAll(".strat-tabs button").forEach(function (b) {
+      b.classList.toggle("on", b.getAttribute("data-stab") === id);
+    });
+    if (id === "varsler") renderVarsler();
+    if (id === "grafer") renderGrafer();
+    if (id === "logg") renderLogg();
+    if (id === "paper") renderPaper();
+  }
+
+  function renderStrategi() {
+    if (!MKTS || !MKTS.length) return;
+    seedLog();
+    showStratTab(state.stratTab || "varsler");
+  }
+
+  function bindV24() {
+    var sw = $("strat-sw");
+    if (sw) sw.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setStratOn(!stratOn());
+    });
+    var open = $("strat-open");
+    if (open) open.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setStratOn(true);
+    });
+    document.querySelectorAll(".strat-tabs button").forEach(function (b) {
+      b.addEventListener("click", function () { showStratTab(b.getAttribute("data-stab")); });
+    });
+    var dsw = $("demo-sw");
+    if (dsw) dsw.addEventListener("click", function (e) { e.stopPropagation(); setStratOn(!stratOn()); });
+    paintStrat(false);
+    demoLoadStatus();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+else start();
+})();</script>
+</body>
+</html>
